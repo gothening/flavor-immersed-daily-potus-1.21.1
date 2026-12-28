@@ -1,0 +1,28 @@
+{
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:whitesugarsyrup"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:grass_jelly_juice"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:grass_jelly_milk_drink",
+    "count": 2
+  },
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_fruit"
+    }
+  ]
+}

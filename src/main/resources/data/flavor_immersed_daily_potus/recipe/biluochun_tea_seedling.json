@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:greentealeavesseed"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:biluochun_tea_seedling",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

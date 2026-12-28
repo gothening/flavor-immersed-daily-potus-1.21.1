@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:rich_coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:candied_beans"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:red_bean_rich_coconut_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

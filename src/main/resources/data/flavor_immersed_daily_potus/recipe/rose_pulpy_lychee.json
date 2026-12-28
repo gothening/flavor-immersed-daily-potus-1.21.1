@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:lycheejuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:rose_black_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:lychee"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:edible_rose"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rose_pulpy_lychee",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

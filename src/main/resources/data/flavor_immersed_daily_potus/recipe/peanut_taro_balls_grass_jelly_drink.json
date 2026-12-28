@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:taro_balls_grass_jelly_drink"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:peanut_bits"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:peanut_taro_balls_grass_jelly_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

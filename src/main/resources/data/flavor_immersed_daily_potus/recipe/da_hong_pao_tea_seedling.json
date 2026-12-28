@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:greentealeavesseed"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:da_hong_pao_tea_seedling",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

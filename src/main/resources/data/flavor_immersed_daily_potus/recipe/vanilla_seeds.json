@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:blue_orchid"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:vanilla_seeds",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_argo:pomelo_juice"
+    },
+    {
+      "item": "flavor_immersed_daily:lemonjuice"
+    },
+    {
+      "item": "flavor_immersed_daily:greentea"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:pomelo_lemon_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ]
+}

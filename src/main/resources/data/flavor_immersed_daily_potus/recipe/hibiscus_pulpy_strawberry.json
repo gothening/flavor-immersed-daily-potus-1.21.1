@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:strawberryjuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:hibiscus_flower_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:strawberry"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:hibiscus_flower"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:hibiscus_pulpy_strawberry",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

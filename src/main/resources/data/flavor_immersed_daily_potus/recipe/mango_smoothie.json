@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:mango"
+    },
+    {
+      "item": "flavor_immersed_daily:sorbet"
+    },
+    {
+      "item": "flavor_immersed_daily:whitesugarsyrup"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:mango_smoothie",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

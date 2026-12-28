@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:grapejuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:magnolia_green_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:grape"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:magnolia_flower"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:magnolia_pulpy_grape",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

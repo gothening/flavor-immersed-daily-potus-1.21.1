@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:sweetmelonjuice"
+    },
+    {
+      "item": "flavor_immersed_daily:cafe_americano"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:melon_americano",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

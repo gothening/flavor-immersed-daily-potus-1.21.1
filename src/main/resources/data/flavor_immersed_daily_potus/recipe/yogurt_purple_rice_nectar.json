@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:yogurt"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:cooked_purple_rice"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:yogurt_purple_rice_nectar",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

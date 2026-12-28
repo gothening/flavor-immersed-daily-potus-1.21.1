@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:green_tea_lattes"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:foam"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:foam_green_tea_latte",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

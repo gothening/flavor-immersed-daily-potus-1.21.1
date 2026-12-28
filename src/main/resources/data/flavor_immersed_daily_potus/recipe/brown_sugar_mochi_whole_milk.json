@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily:brownsugarsyrup"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:mochi"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:brown_sugar_mochi_whole_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

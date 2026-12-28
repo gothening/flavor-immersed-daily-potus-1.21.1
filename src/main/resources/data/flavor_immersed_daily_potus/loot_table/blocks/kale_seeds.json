@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_potus:kale_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_potus:kale"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "flavor_immersed_daily_potus:kale_seeds",
+          "properties": {
+            "age": "7"
+          }
+        }
+      ]
+    }
+  ]
+}

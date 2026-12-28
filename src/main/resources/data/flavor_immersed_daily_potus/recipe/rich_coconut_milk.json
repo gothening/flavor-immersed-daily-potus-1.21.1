@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily:coconutmeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rich_coconut_milk",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:lemonjuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:butterfly_pea_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:slicedlemon"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:nata_de_coco"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:butterfly_pea_pulpy_lemon",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

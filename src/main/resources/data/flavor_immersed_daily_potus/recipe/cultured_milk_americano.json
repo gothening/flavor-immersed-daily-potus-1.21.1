@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:espresso"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:cultured_milk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:cultured_milk_americano",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

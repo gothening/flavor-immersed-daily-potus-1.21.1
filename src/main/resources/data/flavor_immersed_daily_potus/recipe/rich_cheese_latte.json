@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:cafelatte"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:cheese_foam"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rich_cheese_latte",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

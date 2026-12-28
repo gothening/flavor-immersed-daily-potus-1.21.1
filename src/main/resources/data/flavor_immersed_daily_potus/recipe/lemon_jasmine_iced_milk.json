@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:jasmine_green_tea"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:lemon_flavored_syrup"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily:sorbet"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:lemon_jasmine_iced_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

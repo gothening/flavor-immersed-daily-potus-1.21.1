@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:edible_rose"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rose_sauce",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

@@ -1,0 +1,692 @@
+longjing_tea_seedling	seed	longjing_fresh_leaves
+longjing_fresh_leaves	item
+longjing_tea_leaves	item
+biluochun_tea_seedling	seed	biluochun_fresh_leaves
+biluochun_fresh_leaves	item
+biluochun_tea_leaves	item
+tieguanyin_tea_seedling	seed	tieguanyin_fresh_leaves
+tieguanyin_fresh_leaves	item
+tieguanyin_tea_leaves	item
+roasted_tieguanyin_tea_leaves	item
+four_seasons_tea_seedling	seed	four_seasons_fresh_leaves
+four_seasons_fresh_leaves	item
+four_seasons_tea_leaves	item
+jin_xuan_tea_seedling	seed	jin_xuan_fresh_leaves
+jin_xuan_fresh_leaves	item
+jin_xuan_oolong_tea_leaves	item
+da_hong_pao_tea_seedling	seed	da_hong_pao_fresh_leaves
+da_hong_pao_fresh_leaves	item
+da_hong_pao_tea_leaves	item
+roasted_rock_tea_leaves	item
+ceylon_tea_seedling	seed	ceylon_fresh_leaves
+ceylon_fresh_leaves	item
+ceylon_black_tea_leaves	item
+assam_tea_seedling	seed	assam_fresh_leaves
+assam_fresh_leaves	item
+assam_black_tea_leaves	item
+jasmine_flower_seeds	seed	jasmine_flower
+jasmine_flower	item
+osmanthus_seeds	seed	osmanthus
+osmanthus	item
+gardenia_flower_seeds	seed	gardenia_flower
+gardenia_flower	item
+magnolia_flower_seeds	seed	magnolia_flower
+magnolia_flower	item
+edible_rose_seeds	seed	edible_rose
+edible_rose	item
+chrysanthemum_seeds	seed	chrysanthemum
+chrysanthemum	item
+peach_blossom_seeds	seed	peach_blossom
+peach_blossom	item
+honeysuckle_seeds	seed	honeysuckle
+honeysuckle	item
+camellia_seeds	seed	camellia
+camellia	item
+hibiscus_flower_seeds	seed	hibiscus_flower
+hibiscus_flower	item
+lavender_seeds	seed	lavender
+lavender	item
+butterfly_pea_seeds	seed	butterfly_pea
+butterfly_pea	item
+vanilla_seeds	seed	vanilla
+vanilla	item
+taro_seeds	seed	taro
+taro	item
+grass_jelly_seeds	seed	grass_jelly
+grass_jelly	item
+bayberry_seeds	seed	bayberry
+bayberry	item
+kale_seeds	seed	kale
+kale	item
+purple_rice_seeds	seed	purple_rice
+purple_rice	item
+black_sesame_seeds	seed	black_sesame
+black_sesame	item
+longjing_green_tea	drink
+biluochun	drink
+ceylon_black_tea	drink
+assam_black_tea	drink
+tieguanyin	drink
+roasted_tieguanyin	drink
+four_seasons	drink
+jin_xuan_oolong	drink
+da_hong_pao	drink
+roasted_rock_tea	drink
+jasmine_green_tea_leaves	item
+jasmine_green_tea	drink
+gardenia_green_tea_leaves	item
+gardenia_green_tea	drink
+magnolia_green_tea_leaves	item
+magnolia_green_tea	drink
+osmanthus_green_tea_leaves	item
+osmanthus_green_tea	drink
+camellia_green_tea_leaves	item
+camellia_green_tea	drink
+rose_black_tea_leaves	item
+rose_black_tea	drink
+osmanthus_black_tea_leaves	item
+osmanthus_black_tea	drink
+jasmine_black_tea_leaves	item
+jasmine_black_tea	drink
+osmanthus_oolong_leaves	item
+osmanthus_oolong	drink
+magnolia_oolong_leaves	item
+magnolia_oolong	drink
+peach_blossom_oolong_leaves	item
+peach_blossom_oolong	drink
+gardenia_oolong_leaves	item
+gardenia_oolong	drink
+chrysanthemum_tea	drink
+honeysuckle_tea	drink
+hibiscus_flower_tea	drink
+butterfly_pea_tea	drink
+espresso	drink
+cold_brew	drink
+light_milk	item
+condensed_milk	item
+velvet_milk	item
+milk_froth	item
+foam	item
+cheese	item
+cheese_foam	item
+sea_salt_foam	item
+oat_milk	drink
+coconut_milk	drink
+rich_coconut_milk	drink
+soda_base	item
+cultured_milk	drink
+caramel	item
+caramel_syrup	item
+vanilla_syrup	item
+osmanthus_syrup	item
+rose_syrup	item
+jasmine_syrup	item
+rose_sauce	item
+honey_pomelo_sauce	item		flavor_immersed_daily_argo
+black_sesame_powder	item
+black_sesame_sauce	item
+peanut_bits	item
+white_chocolate	item
+cinnamon_syrup	item
+taro_paste	item
+shredded_coconut	item
+coconut_chips	item
+brown_sugar_pearls	item
+sago	item
+taro_balls	item
+sweet_potato_balls	item
+purple_yam_balls	item
+mochi	item
+sticky_rice_dumplings	item
+fermented_rice	item
+cooked_purple_rice	item
+pudding	item
+creme_brulee	item
+candied_beans	item
+peach_gum	item
+nata_de_coco	item
+coconut_jelly	item
+crystal_jelly	item
+dried_grass_jelly	item
+grass_jelly_juice	item
+grass_jelly_jelly	item
+popping_boba	item
+cheese_cake_bites	item
+chocolate_sandwich_cookie_bits	item
+smoked_plum	item
+smoked_plum_flavored_sauce	item
+vanilla_ice_cream	item
+hot_fresh_milk	drink
+pomelo_flavored_syrup	item		flavor_immersed_daily_argo
+lemon_flavored_syrup	item
+apple_latte	drink
+apple_americano	drink
+apple_smoothie	drink
+apple_sparkling_water	drink
+green_apple_jam	item
+green_apple_juice	item
+green_apple_latte	drink
+green_apple_americano	drink
+green_apple_smoothie	drink
+green_apple_sparkling_water	drink
+banana_latte	drink
+banana_americano	drink
+banana_smoothie	drink
+banana_sparkling_water	drink
+starfruit_latte	drink
+starfruit_americano	drink
+starfruit_smoothie	drink
+starfruit_sparkling_water	drink
+dragon_fruit_latte	drink
+dragon_fruit_americano	drink
+dragon_fruit_smoothie	drink
+dragon_fruit_sparkling_water	drink
+hami_melon_latte	drink
+hami_melon_americano	drink
+hami_melon_smoothie	drink
+hami_melon_sparkling_water	drink
+hawthorn_latte	drink
+hawthorn_americano	drink
+hawthorn_smoothie	drink
+hawthorn_sparkling_water	drink
+honey_peach_latte	drink
+honey_peach_americano	drink
+honey_peach_smoothie	drink
+honey_peach_sparkling_water	drink
+kiwi_latte	drink
+kiwi_americano	drink
+kiwi_smoothie	drink
+kiwi_sparkling_water	drink
+lemon_latte	drink
+lemon_americano	drink
+lemon_smoothie	drink
+lemon_sparkling_water	drink
+loquat_latte	drink
+loquat_americano	drink
+loquat_smoothie	drink
+loquat_sparkling_water	drink
+lychee_latte	drink
+lychee_americano	drink
+lychee_smoothie	drink
+lychee_sparkling_water	drink
+mangosteen_latte	drink
+mangosteen_americano	drink
+mangosteen_smoothie	drink
+mangosteen_sparkling_water	drink
+nectarine_latte	drink
+nectarine_americano	drink
+nectarine_smoothie	drink
+nectarine_sparkling_water	drink
+orange_c_latte	drink
+orange_c_americano	drink
+orange_smoothie	drink
+orange_sparkling_water	drink
+snow_pear_latte	drink
+snow_pear_americano	drink
+snow_pear_smoothie	drink
+snow_pear_sparkling_water	drink
+pineapple_latte	drink
+pineapple_americano	drink
+pineapple_smoothie	drink
+pineapple_sparkling_water	drink
+plum_latte	drink
+plum_americano	drink
+plum_smoothie	drink
+plum_sparkling_water	drink
+pomegranate_latte	drink
+pomegranate_americano	drink
+pomegranate_smoothie	drink
+pomegranate_sparkling_water	drink
+jujube_jam	item
+jujube_juice	item
+jujube_latte	drink
+jujube_americano	drink
+jujube_smoothie	drink
+jujube_sparkling_water	drink
+winter_jujube_latte	drink
+winter_jujube_americano	drink
+winter_jujube_smoothie	drink
+winter_jujube_sparkling_water	drink
+melon_latte	drink
+melon_americano	drink
+melon_smoothie	drink
+melon_sparkling_water	drink
+mandarin_latte	drink
+mandarin_americano	drink
+tangerine_smoothie	drink
+tangerine_sparkling_water	drink
+blueberry_latte	drink
+blueberry_americano	drink
+blueberry_smoothie	drink
+blueberry_sparkling_water	drink
+grape_latte	drink
+grape_americano	drink
+grape_smoothie	drink
+grape_sparkling_water	drink
+green_grape_latte	drink
+green_grape_americano	drink
+green_grape_smoothie	drink
+green_grape_sparkling_water	drink
+mulberry_latte	drink
+mulberry_americano	drink
+mulberry_smoothie	drink
+mulberry_sparkling_water	drink
+strawberry_latte	drink
+strawberry_americano	drink
+strawberry_smoothie	drink
+strawberry_sparkling_water	drink
+apricot_latte	drink
+apricot_americano	drink
+apricot_smoothie	drink
+apricot_sparkling_water	drink
+cherry_latte	drink
+cherry_americano	drink
+cherry_smoothie	drink
+cherry_sparkling_water	drink
+fresh_coconut_latte	drink
+young_coconut_cold_brew_americano	drink
+coconut_smoothie	drink
+coconut_sparkling_water	drink
+durian_latte	drink
+durian_americano	drink
+durian_smoothie	drink
+durian_sparkling_water	drink
+mango_latte	drink
+mango_americano	drink
+mango_smoothie	drink
+mango_sparkling_water	drink
+papaya_latte	drink
+papaya_americano	drink
+papaya_smoothie	drink
+papaya_sparkling_water	drink
+green_plum_latte	drink
+green_plum_americano	drink
+green_plum_smoothie	drink
+green_plum_sparkling_water	drink
+watermelon_latte	drink
+watermelon_americano	drink
+watermelon_smoothie	drink
+watermelon_sparkling_water	drink
+blood_orange_jam	item
+blood_orange_juice	item
+blood_orange_latte	drink
+blood_orange_americano	drink
+blood_orange_smoothie	drink
+blood_orange_sparkling_water	drink
+trifoliate_orange_jam	item
+trifoliate_orange_juice	item
+citrus_latte	drink
+citrus_americano	drink
+citrus_smoothie	drink
+citrus_sparkling_water	drink
+dekopon_jam	item
+dekopon_juice	item
+dekopon_latte	drink
+dekopon_americano	drink
+dekopon_smoothie	drink
+dekopon_sparkling_water	drink
+horn_melon_jam	item
+horn_melon_juice	item
+horn_melon_latte	drink
+horn_melon_americano	drink
+horn_melon_smoothie	drink
+horn_melon_sparkling_water	drink
+flat_peach_jam	item
+flat_peach_juice	item
+flat_peach_latte	drink
+flat_peach_americano	drink
+flat_peach_smoothie	drink
+flat_peach_sparkling_water	drink
+green_mango_jam	item
+green_mango_juice	item
+green_mango_latte	drink
+green_mango_americano	drink
+green_mango_smoothie	drink
+green_mango_sparkling_water	drink
+yellow_peach_jam	item
+yellow_peach_juice	item
+yellow_peach_latte	drink
+yellow_peach_americano	drink
+yellow_peach_smoothie	drink
+yellow_peach_sparkling_water	drink
+pomelo_c_latte	drink		flavor_immersed_daily_argo
+pomelo_c_americano	drink		flavor_immersed_daily_argo
+pomelo_smoothie	drink		flavor_immersed_daily_argo
+pomelo_sparkling_water	drink		flavor_immersed_daily_argo
+guava_latte	drink		flavor_immersed_daily_argo
+guava_americano	drink		flavor_immersed_daily_argo
+guava_smoothie	drink		flavor_immersed_daily_argo
+guava_sparkling_water	drink		flavor_immersed_daily_argo
+bayberry_jam	item
+bayberry_juice	item
+bayberry_latte	drink
+bayberry_americano	drink
+bayberry_smoothie	drink
+bayberry_sparkling_water	drink
+sweet_berry_latte	drink
+sweet_berry_americano	drink
+sweet_berry_smoothie	drink
+sweet_berry_sparkling_water	drink
+caramel_latte	drink
+iced_americano	drink
+vanilla_ice_cream_latte	drink
+soy_milk_latte	drink
+butter_latte	drink
+butter_americano	drink
+fresh_coconut_matcha_latte	drink
+cheese_matcha_latte	drink
+cream_latte	drink
+dark_chocolate_americano	drink
+dark_chocolate_latte	drink
+white_chocolate_americano	drink
+white_chocolate_latte	drink
+jasmine_latte	drink
+black_sesame_latte	drink
+cafe_au_lait	drink
+velvet_latte	drink
+matcha_velvet_latte	drink
+apple_cinnamon_americano	drink
+cultured_milk_americano	drink
+oat_latte	drink
+vanilla_latte	drink
+vanilla_americano	drink
+caramel_macchiato	drink
+rich_cheese_latte	drink
+foam_americano	drink
+rose_latte	drink
+rose_americano	drink
+rose_matcha_latte	drink
+jasmine_green_milk_tea	drink
+apple_green_milk_tea	drink
+taro_paste_milk_tea	drink
+taro_paste_green_milk_tea	drink
+cookie_milk_tea	drink
+cookie_green_milk_tea	drink
+taro_balls_milk_tea	drink
+taro_balls_green_milk_tea	drink
+green_grape_jasmine_milk_tea	drink
+green_grape_jasmine_green_milk_tea	drink
+cheese_cake_milk_tea	drink
+creme_brulee_milk_tea	drink
+creme_brulee_green_milk_tea	drink
+ceylon_milk_tea	drink
+vanilla_milk_tea	drink
+foam_black_tea	drink
+foam_green_tea	drink
+foam_black_tea_latte	drink
+foam_green_tea_latte	drink
+black_tea_latte	drink
+pudding_pearls_milk_tea	drink
+red_bean_milk_tea	drink
+red_bean_pearls_milk_tea	drink
+taro_balls_pearls_milk_tea	drink
+matcha_cheese_foam	drink
+grape_jasmine_iced_milk	drink
+apple_jasmine_iced_milk	drink
+lemon_jasmine_iced_milk	drink
+pomelo_jasmine_iced_milk	drink		flavor_immersed_daily_argo
+lemon_black_tea_latte	drink
+lemon_green_tea_latte	drink
+brown_sugar_pearls_whole_milk	drink
+osmanthus_fermented_rice_dumplings	drink
+fresh_coconut_matcha_mochi	drink
+mango_pomelo_sago	drink		flavor_immersed_daily_argo
+yogurt_purple_rice_nectar	drink
+sago_nectar	drink
+nata_de_coco_sago_nectar	drink
+pudding_sago_nectar	drink
+brown_sugar_pearls_cocoa_drink	drink
+mango_coconut_yogurt_drink	drink
+banana_cocoa_yogurt_drink	drink
+osmanthus_peach_gum_nectar	drink
+jujube_peach_gum_nectar	drink
+honey_peach_gum_drink	drink
+crystal_jelly_whole_milk	drink
+red_bean_crystal_jelly	drink
+brown_sugar_mochi_whole_milk	drink
+taro_paste_mochi_whole_milk	drink
+taro_balls_sago_nectar	drink
+jasmine_pure_tea	drink
+watermelon_boba	drink
+kale_garden_tea	drink
+grape_lemon_tea	drink
+pomelo_lemon_tea	drink		flavor_immersed_daily_argo
+starfruit_pineapple_snow_pear_iced_tea	drink
+starfruit_pineapple_snow_pear_iced_tea_americano	drink
+peach_four_seasons	drink
+taro_balls_grape_iced_tea	drink
+peach_mango_iced_tea	drink
+cheese_taro_balls_grape	drink		flavor_immersed_daily_fruit
+lemon_green_tea	drink
+chilled_lemon_water	drink
+chilled_pomelo_water	drink		flavor_immersed_daily_argo
+honey_pomelo_tea	drink		flavor_immersed_daily_argo
+passionfruit_flavored_pineapple_tea	drink
+green_plum_crystal_jelly	drink
+lychee_crystal_jelly	drink
+grape_crystal_jelly	drink
+lemon_crystal_jelly	drink
+mango_boba	drink
+strawberry_boba	drink
+green_grape_boba	drink
+matcha_frappe	drink
+black_tea_frappe	drink
+coffee_frappe	drink
+strawberry_frappe	drink
+double_peach_frappe	drink
+cocoa_frappe	drink
+mango_frappe	drink
+vanilla_frappe	drink
+coconut_mango_frappe	drink
+jasmine_light_milk_tea	drink
+osmanthus_light_milk_tea	drink
+gardenia_light_milk_tea	drink
+magnolia_light_milk_tea	drink
+rose_light_milk_tea	drink
+camellia_light_milk_tea	drink
+longjing_light_milk_tea	drink
+biluochun_light_milk_tea	drink
+tieguanyin_light_milk_tea	drink
+four_seasons_light_milk_tea	drink
+jin_xuan_light_milk_tea	drink
+da_hong_pao_light_milk_tea	drink
+rock_oolong_light_milk_tea	drink
+ceylon_light_milk_tea	drink
+assam_light_milk_tea	drink
+osmanthus_longjing_light_milk_tea	drink
+peach_oolong_light_milk_tea	drink
+gardenia_oolong_light_milk_tea	drink
+magnolia_oolong_light_milk_tea	drink
+peach_blossom_oolong_light_milk_tea	drink
+osmanthus_rock_tea_light_milk_tea	drink
+jasmine_snow_cap_light_milk_tea	drink
+sea_salt_rock_tea_light_milk_tea	drink
+roasted_oolong_light_milk_tea	drink
+rose_lychee_light_milk_tea	drink
+osmanthus_smoked_plum_light_milk_tea	drink
+lavender_light_milk_tea	drink
+honey_pomelo_light_milk_tea	drink		flavor_immersed_daily_argo
+jasmine_coconut_light_milk_tea	drink
+gardenia_white_peach_light_milk_tea	drink
+fermented_rice_fresh_milk_tea	drink
+osmanthus_fermented_rice_milk_tea	drink
+rose_fermented_rice_fresh_milk	drink
+fermented_rice_mochi_milk_tea	drink
+osmanthus_red_bean_fresh_milk	drink
+osmanthus_sticky_rice_milk_tea	drink
+black_sesame_fresh_milk_tea	drink
+black_sesame_paste_whole_milk	drink
+black_sesame_walnut_milk	drink
+peanut_fresh_milk_tea	drink
+peanut_mochi_whole_milk	drink
+peanut_black_sesame_whole_milk	drink
+red_bean_mochi_milk_tea	drink
+red_bean_sticky_rice_whole_milk	drink
+red_bean_matcha_fresh_milk	drink
+peach_gum_jujube_whole_milk	drink
+osmanthus_peach_gum_milk_tea	drink
+snow_fungus_peach_gum_whole_milk	drink
+jujube_walnut_milk_tea	drink
+purple_rice_fermented_rice_whole_milk	drink
+pulpy_grape	drink		flavor_immersed_daily_fruit
+pulpy_green_grape	drink		flavor_immersed_daily_fruit
+pulpy_mango	drink		flavor_immersed_daily_fruit
+pulpy_strawberry	drink		flavor_immersed_daily_fruit
+pulpy_peach	drink
+pulpy_lychee	drink		flavor_immersed_daily_fruit
+pulpy_bayberry	drink
+pulpy_mulberry	drink		flavor_immersed_daily_fruit
+pulpy_watermelon	drink		flavor_immersed_daily_fruit
+pulpy_guava	drink		flavor_immersed_daily_argo
+cheese_pulpy_grape	drink		flavor_immersed_daily_fruit
+cheese_pulpy_green_grape	drink		flavor_immersed_daily_fruit
+cheese_pulpy_strawberry	drink		flavor_immersed_daily_fruit
+cheese_pulpy_mango	drink		flavor_immersed_daily_fruit
+cheese_pulpy_peach	drink
+cheese_pulpy_lychee	drink		flavor_immersed_daily_fruit
+cheese_pulpy_blueberry	drink		flavor_immersed_daily_fruit
+cheese_pulpy_mulberry	drink		flavor_immersed_daily_fruit
+cheese_pulpy_dragon_fruit	drink		flavor_immersed_daily_fruit
+cheese_pulpy_pineapple	drink		flavor_immersed_daily_fruit
+rose_pulpy_lychee	drink
+jasmine_pulpy_green_grape	drink
+osmanthus_pulpy_snow_pear	drink
+gardenia_pulpy_peach	drink
+magnolia_pulpy_grape	drink
+hibiscus_pulpy_strawberry	drink
+peach_blossom_pulpy_yellow_peach	drink
+butterfly_pea_pulpy_lemon	drink
+rose_cheese_pulpy_lychee	drink
+osmanthus_cheese_pulpy_grape	drink
+original_grass_jelly_drink	drink
+fresh_milk_grass_jelly_drink	drink
+coconut_milk_grass_jelly_drink	drink
+taro_balls_grass_jelly_drink	drink
+red_bean_grass_jelly_drink	drink
+peanut_grass_jelly_drink	drink
+pearls_grass_jelly_drink	drink
+nata_de_coco_grass_jelly_drink	drink
+pudding_grass_jelly_drink	drink
+mochi_grass_jelly_drink	drink
+taro_paste_grass_jelly_drink	drink
+purple_rice_grass_jelly_drink	drink
+red_bean_taro_balls_grass_jelly_drink	drink
+peanut_taro_balls_grass_jelly_drink	drink
+pearls_taro_balls_grass_jelly_drink	drink
+red_bean_peanut_grass_jelly_drink	drink
+coconut_milk_taro_balls_grass_jelly_drink	drink
+mango_coconut_milk_grass_jelly_drink	drink
+signature_grass_jelly_drink	drink
+deluxe_grass_jelly_drink	drink
+jasmine_young_coconut	drink
+osmanthus_young_coconut	drink
+green_grape_young_coconut	drink
+lychee_young_coconut	drink
+lemon_young_coconut	drink
+watermelon_young_coconut	drink
+fresh_coconut_fresh_milk_tea	drink
+fresh_coconut_jasmine_milk_tea	drink
+fresh_coconut_oolong_milk_tea	drink
+fresh_coconut_cocoa	drink
+fresh_coconut_black_sesame	drink
+taro_paste_rich_coconut_milk	drink
+red_bean_rich_coconut_milk	drink
+mango_rich_coconut_milk	drink
+original_coconut_jelly_drink	drink
+double_coconut	drink
+mango_coconut_jelly_drink	drink
+strawberry_coconut_jelly_drink	drink
+matcha_coconut_jelly_drink	drink
+all_coconut_supreme	drink
+pulpy_blueberry	drink		flavor_immersed_daily_fruit
+pulpy_dragon_fruit	drink		flavor_immersed_daily_fruit
+pulpy_pineapple	drink		flavor_immersed_daily_fruit
+osmanthus_pulpy_grape	drink
+rose_popsicle	food	2
+honey_pomelo_popsicle	food	2	flavor_immersed_daily_argo
+black_sesame_popsicle	food	2
+grass_jelly_popsicle	food	2
+smoked_plum_popsicle	food	2
+green_apple_popsicle	food	2
+red_date_popsicle	food	2
+bayberry_popsicle	food	2
+rose_ice_cream	food	4
+honey_pomelo_ice_cream	food	4	flavor_immersed_daily_argo
+black_sesame_ice_cream	food	4
+grass_jelly_ice_cream	food	4
+smoked_plum_ice_cream	food	4
+green_apple_ice_cream	food	4
+red_date_ice_cream	food	4
+bayberry_ice_cream	food	4
+rose_soda	drink	4	flavor_immersed_daily_fruit
+honey_pomelo_soda	drink	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+grass_jelly_soda	drink	4	flavor_immersed_daily_fruit
+smoked_plum_soda	drink	4	flavor_immersed_daily_fruit
+green_apple_soda	drink	4	flavor_immersed_daily_fruit
+red_date_soda	drink	4	flavor_immersed_daily_fruit
+bayberry_soda	drink	4	flavor_immersed_daily_fruit
+rose_milk_drink	drink	4	flavor_immersed_daily_fruit
+honey_pomelo_milk_drink	drink	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+black_sesame_milk_drink	drink	4	flavor_immersed_daily_fruit
+grass_jelly_milk_drink	drink	4	flavor_immersed_daily_fruit
+smoked_plum_milk_drink	drink	4	flavor_immersed_daily_fruit
+green_apple_milk_drink	drink	4	flavor_immersed_daily_fruit
+red_date_milk_drink	drink	4	flavor_immersed_daily_fruit
+bayberry_milk_drink	drink	4	flavor_immersed_daily_fruit
+rose_yogurt	food	4	flavor_immersed_daily_fruit
+honey_pomelo_yogurt	food	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+black_sesame_yogurt	food	4	flavor_immersed_daily_fruit
+grass_jelly_yogurt	food	4	flavor_immersed_daily_fruit
+smoked_plum_yogurt	food	4	flavor_immersed_daily_fruit
+green_apple_yogurt	food	4	flavor_immersed_daily_fruit
+red_date_yogurt	food	4	flavor_immersed_daily_fruit
+bayberry_yogurt	food	4	flavor_immersed_daily_fruit
+rose_fried_yogurt	food	4	flavor_immersed_daily_fruit
+honey_pomelo_fried_yogurt	food	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+black_sesame_fried_yogurt	food	4	flavor_immersed_daily_fruit
+smoked_plum_fried_yogurt	food	4	flavor_immersed_daily_fruit
+green_apple_fried_yogurt	food	4	flavor_immersed_daily_fruit
+red_date_fried_yogurt	food	4	flavor_immersed_daily_fruit
+bayberry_fried_yogurt	food	4	flavor_immersed_daily_fruit
+rose_rice	food	6	flavor_immersed_daily_fruit
+black_sesame_rice	food	6	flavor_immersed_daily_fruit
+red_date_rice	food	6	flavor_immersed_daily_fruit
+rose_fruit_tea	drink	4	flavor_immersed_daily_fruit
+grass_jelly_fruit_tea	drink	4	flavor_immersed_daily_fruit
+smoked_plum_fruit_tea	drink	4	flavor_immersed_daily_fruit
+green_apple_fruit_tea	drink	4	flavor_immersed_daily_fruit
+red_date_fruit_tea	drink	4	flavor_immersed_daily_fruit
+bayberry_fruit_tea	drink	4	flavor_immersed_daily_fruit
+rose_jelly	food	4	flavor_immersed_daily_fruit
+honey_pomelo_jelly	food	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+black_sesame_jelly	food	4	flavor_immersed_daily_fruit
+smoked_plum_jelly	food	4	flavor_immersed_daily_fruit
+green_apple_jelly	food	4	flavor_immersed_daily_fruit
+red_date_jelly	food	4	flavor_immersed_daily_fruit
+bayberry_jelly	food	4	flavor_immersed_daily_fruit
+rose_hard_candy	food	2	flavor_immersed_daily_fruit
+honey_pomelo_hard_candy	food	2	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+black_sesame_hard_candy	food	2	flavor_immersed_daily_fruit
+smoked_plum_hard_candy	food	2	flavor_immersed_daily_fruit
+green_apple_hard_candy	food	2	flavor_immersed_daily_fruit
+red_date_hard_candy	food	2	flavor_immersed_daily_fruit
+bayberry_hard_candy	food	2	flavor_immersed_daily_fruit
+rose_gummy_candy	food	2	flavor_immersed_daily_fruit
+honey_pomelo_gummy_candy	food	2	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+smoked_plum_gummy_candy	food	2	flavor_immersed_daily_fruit
+green_apple_gummy_candy	food	2	flavor_immersed_daily_fruit
+red_date_gummy_candy	food	2	flavor_immersed_daily_fruit
+bayberry_gummy_candy	food	2	flavor_immersed_daily_fruit
+honey_pomelo_preserved_fruit	food	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+smoked_plum_preserved_fruit	food	4	flavor_immersed_daily_fruit
+green_apple_preserved_fruit	food	4	flavor_immersed_daily_fruit
+red_date_preserved_fruit	food	4	flavor_immersed_daily_fruit
+bayberry_preserved_fruit	food	4	flavor_immersed_daily_fruit
+rose_sorbet	food	4	flavor_immersed_daily_fruit
+honey_pomelo_sorbet	food	4	flavor_immersed_daily_argo,flavor_immersed_daily_fruit
+black_sesame_sorbet	food	4	flavor_immersed_daily_fruit
+grass_jelly_sorbet	food	4	flavor_immersed_daily_fruit
+smoked_plum_sorbet	food	4	flavor_immersed_daily_fruit
+green_apple_sorbet	food	4	flavor_immersed_daily_fruit
+red_date_sorbet	food	4	flavor_immersed_daily_fruit
+bayberry_sorbet	food	4	flavor_immersed_daily_fruit

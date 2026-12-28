@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:edible_rose"
+    },
+    {
+      "item": "flavor_immersed_daily:whitesugarsyrup"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rose_syrup",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

@@ -1,0 +1,20 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:honeypeachsapling"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:peach_gum",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

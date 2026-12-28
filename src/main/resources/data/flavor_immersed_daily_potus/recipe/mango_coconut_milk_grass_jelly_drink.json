@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:coconut_milk_grass_jelly_drink"
+    },
+    {
+      "item": "flavor_immersed_daily:mango"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:sago"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:mango_coconut_milk_grass_jelly_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

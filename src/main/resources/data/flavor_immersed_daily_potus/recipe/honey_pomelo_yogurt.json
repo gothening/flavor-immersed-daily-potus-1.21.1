@@ -1,0 +1,29 @@
+{
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:yogurt"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:honey_pomelo_sauce"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:pomelo"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:honey_pomelo_yogurt",
+    "count": 2
+  },
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_fruit"
+    }
+  ]
+}

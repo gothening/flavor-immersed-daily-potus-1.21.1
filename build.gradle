@@ -1,0 +1,52 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'com.flavor_immersed_daily_potus'
+version = '1.1.1'
+base.archivesName = 'flavor_immersed_daily_potus-1.21.1'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.219'
+    mods {
+        flavor_immersed_daily_potus {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+def neoMavenMirror = providers.gradleProperty('neoMavenMirror')
+if (neoMavenMirror.isPresent()) {
+    repositories.withType(MavenArtifactRepository).configureEach { repo ->
+        if (repo.url?.host == 'maven.neoforged.net' && repo.url.path.startsWith('/releases')) {
+            repo.url = uri(neoMavenMirror.get())
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+tasks.named('processResources', ProcessResources) {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: project.version
+    }
+}
+
+repositories { maven { url = 'https://maven.blamejared.com' } }
+dependencies {
+    compileOnly 'mezz.jei:jei-1.21.1-common-api:19.25.0.322'
+    compileOnly 'mezz.jei:jei-1.21.1-neoforge-api:19.25.0.322'
+}
+
+ext.fidMinecraft = '1.21.1'
+ext.fidChinese = '细乳戏分茶'
+ext.fidEnglish = 'potus'
+apply from: 'fid-release.gradle'

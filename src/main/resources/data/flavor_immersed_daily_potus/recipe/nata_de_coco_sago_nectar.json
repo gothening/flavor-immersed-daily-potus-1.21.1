@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:nata_de_coco"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:sago"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:nata_de_coco_sago_nectar",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

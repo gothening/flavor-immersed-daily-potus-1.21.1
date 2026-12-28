@@ -1,0 +1,17 @@
+{
+  "values": [
+    "flavor_immersed_daily:brownsugarsyrup",
+    "flavor_immersed_daily:whitesugarsyrup",
+    "flavor_immersed_daily_potus:caramel_syrup",
+    "flavor_immersed_daily_potus:cinnamon_syrup",
+    "flavor_immersed_daily_potus:jasmine_syrup",
+    "flavor_immersed_daily_potus:lemon_flavored_syrup",
+    "flavor_immersed_daily_potus:osmanthus_syrup",
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_flavored_syrup",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:rose_syrup",
+    "flavor_immersed_daily_potus:vanilla_syrup"
+  ]
+}

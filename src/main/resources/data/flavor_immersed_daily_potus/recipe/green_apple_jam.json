@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:greenapple"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:green_apple_jam",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "squeezingmachine",
+  "cookingTime": 160
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_potus:ceylon_tea_seedling"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_potus:ceylon_fresh_leaves"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "flavor_immersed_daily_potus:ceylon_tea_seedling",
+          "properties": {
+            "age": "7"
+          }
+        }
+      ]
+    }
+  ]
+}

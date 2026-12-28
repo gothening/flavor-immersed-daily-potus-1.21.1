@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:redtea"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:chocolate_sandwich_cookie_bits"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:cookie_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

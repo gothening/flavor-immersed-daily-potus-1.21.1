@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:coconutjuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:nata_de_coco"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:coconut_jelly"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:shredded_coconut"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:double_coconut",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

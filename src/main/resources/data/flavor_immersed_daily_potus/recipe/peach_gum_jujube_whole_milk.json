@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:peach_gum"
+    },
+    {
+      "item": "flavor_immersed_daily:reddate"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:peach_gum_jujube_whole_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

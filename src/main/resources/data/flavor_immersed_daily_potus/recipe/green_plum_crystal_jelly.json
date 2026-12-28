@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:greenplumjuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:crystal_jelly"
+    },
+    {
+      "item": "flavor_immersed_daily:greentea"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:green_plum_crystal_jelly",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

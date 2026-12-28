@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:biluochun"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:light_milk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:biluochun_light_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

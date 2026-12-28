@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:vanilla_latte"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:caramel"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:caramel_macchiato",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

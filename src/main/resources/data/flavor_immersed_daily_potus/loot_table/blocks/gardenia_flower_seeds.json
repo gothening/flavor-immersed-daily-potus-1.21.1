@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_potus:gardenia_flower_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_potus:gardenia_flower"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "flavor_immersed_daily_potus:gardenia_flower_seeds",
+          "properties": {
+            "age": "7"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:jasmine_green_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:greengrapejam"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:green_grape_jasmine_green_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

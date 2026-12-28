@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:four_seasons"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:honey_pomelo_sauce"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:light_milk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:honey_pomelo_light_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ]
+}

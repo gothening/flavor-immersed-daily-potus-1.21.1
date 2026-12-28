@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:greenplumjuice"
+    },
+    {
+      "item": "flavor_immersed_daily:cafelatte"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:green_plum_latte",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

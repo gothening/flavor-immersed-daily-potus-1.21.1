@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:pulpy_pineapple"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:cheese_foam"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:cheese_pulpy_pineapple",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_fruit"
+    }
+  ]
+}

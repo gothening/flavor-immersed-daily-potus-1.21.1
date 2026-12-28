@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:four_seasons_tea_leaves"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:magnolia_flower"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:magnolia_oolong_leaves",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "jar",
+  "cookingTime": 160
+}

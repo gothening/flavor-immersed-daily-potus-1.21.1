@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:coconutjuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:osmanthus_oolong"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:osmanthus_young_coconut",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:fresh_coconut_latte"
+    },
+    {
+      "item": "flavor_immersed_daily:greenteapowder"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:fresh_coconut_matcha_latte",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily:cocoapowder"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:brown_sugar_pearls"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:brown_sugar_pearls_cocoa_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

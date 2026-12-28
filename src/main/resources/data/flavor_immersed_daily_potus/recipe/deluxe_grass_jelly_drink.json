@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:signature_grass_jelly_drink"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:brown_sugar_pearls"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:nata_de_coco"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:deluxe_grass_jelly_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

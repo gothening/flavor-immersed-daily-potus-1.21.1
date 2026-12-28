@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:lemonjuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:crystal_jelly"
+    },
+    {
+      "item": "flavor_immersed_daily:whitesugarsyrup"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:lemon_crystal_jelly",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

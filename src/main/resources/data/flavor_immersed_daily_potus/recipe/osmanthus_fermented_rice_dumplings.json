@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:osmanthus"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:fermented_rice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:sticky_rice_dumplings"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:osmanthus_fermented_rice_dumplings",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

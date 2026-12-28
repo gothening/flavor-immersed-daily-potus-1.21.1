@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily:greenteapowder"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:coconut_jelly"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:matcha_coconut_jelly_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

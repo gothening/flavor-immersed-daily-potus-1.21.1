@@ -1,0 +1,20 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:peach_gum"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:honey_peach_gum_drink",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "teapot",
+  "cookingTime": 40
+}

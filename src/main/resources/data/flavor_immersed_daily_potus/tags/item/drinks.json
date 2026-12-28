@@ -1,0 +1,788 @@
+{
+  "values": [
+    "flavor_immersed_daily:cafelatte",
+    "flavor_immersed_daily:green_tea_lattes",
+    "flavor_immersed_daily:greentea",
+    "flavor_immersed_daily:lemonredtea",
+    "flavor_immersed_daily:mochacafe",
+    "flavor_immersed_daily:redtea",
+    {
+      "id": "flavor_immersed_daily_fruit:apple_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:apricot_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:banana_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:blueberry_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:carambola_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:cherry_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:coconut_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:dragonfruit_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:durian_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:grape_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:greengrape_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:greenplum_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:hamimelon_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:hawthorn_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:honeypeach_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:kiwifruit_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:lemon_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:loquat_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:lychee_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:mango_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:mangosteen_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:mulberry_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:nectarine_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:orange_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:pawpaw_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:pear_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:pineapple_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:plum_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:pomegranate_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:strawberry_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:sweetberry_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:sweetmelon_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:tangerine_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:watermelon_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_fruit:winterjujube_fruit_tea",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:all_coconut_supreme",
+    "flavor_immersed_daily_potus:apple_americano",
+    "flavor_immersed_daily_potus:apple_cinnamon_americano",
+    "flavor_immersed_daily_potus:apple_green_milk_tea",
+    "flavor_immersed_daily_potus:apple_jasmine_iced_milk",
+    "flavor_immersed_daily_potus:apple_latte",
+    "flavor_immersed_daily_potus:apple_smoothie",
+    "flavor_immersed_daily_potus:apple_sparkling_water",
+    "flavor_immersed_daily_potus:apricot_americano",
+    "flavor_immersed_daily_potus:apricot_latte",
+    "flavor_immersed_daily_potus:apricot_smoothie",
+    "flavor_immersed_daily_potus:apricot_sparkling_water",
+    "flavor_immersed_daily_potus:assam_black_tea",
+    "flavor_immersed_daily_potus:assam_light_milk_tea",
+    "flavor_immersed_daily_potus:banana_americano",
+    "flavor_immersed_daily_potus:banana_cocoa_yogurt_drink",
+    "flavor_immersed_daily_potus:banana_latte",
+    "flavor_immersed_daily_potus:banana_smoothie",
+    "flavor_immersed_daily_potus:banana_sparkling_water",
+    "flavor_immersed_daily_potus:bayberry_americano",
+    "flavor_immersed_daily_potus:bayberry_latte",
+    "flavor_immersed_daily_potus:bayberry_smoothie",
+    "flavor_immersed_daily_potus:bayberry_sparkling_water",
+    "flavor_immersed_daily_potus:biluochun",
+    "flavor_immersed_daily_potus:biluochun_light_milk_tea",
+    "flavor_immersed_daily_potus:black_sesame_fresh_milk_tea",
+    "flavor_immersed_daily_potus:black_sesame_latte",
+    "flavor_immersed_daily_potus:black_sesame_paste_whole_milk",
+    "flavor_immersed_daily_potus:black_sesame_walnut_milk",
+    "flavor_immersed_daily_potus:black_tea_frappe",
+    "flavor_immersed_daily_potus:black_tea_latte",
+    "flavor_immersed_daily_potus:blood_orange_americano",
+    "flavor_immersed_daily_potus:blood_orange_latte",
+    "flavor_immersed_daily_potus:blood_orange_smoothie",
+    "flavor_immersed_daily_potus:blood_orange_sparkling_water",
+    "flavor_immersed_daily_potus:blueberry_americano",
+    "flavor_immersed_daily_potus:blueberry_latte",
+    "flavor_immersed_daily_potus:blueberry_smoothie",
+    "flavor_immersed_daily_potus:blueberry_sparkling_water",
+    "flavor_immersed_daily_potus:brown_sugar_mochi_whole_milk",
+    "flavor_immersed_daily_potus:brown_sugar_pearls_cocoa_drink",
+    "flavor_immersed_daily_potus:brown_sugar_pearls_whole_milk",
+    "flavor_immersed_daily_potus:butter_americano",
+    "flavor_immersed_daily_potus:butter_latte",
+    "flavor_immersed_daily_potus:butterfly_pea_pulpy_lemon",
+    "flavor_immersed_daily_potus:butterfly_pea_tea",
+    "flavor_immersed_daily_potus:cafe_au_lait",
+    "flavor_immersed_daily_potus:camellia_green_tea",
+    "flavor_immersed_daily_potus:camellia_light_milk_tea",
+    "flavor_immersed_daily_potus:caramel_latte",
+    "flavor_immersed_daily_potus:caramel_macchiato",
+    "flavor_immersed_daily_potus:ceylon_black_tea",
+    "flavor_immersed_daily_potus:ceylon_light_milk_tea",
+    "flavor_immersed_daily_potus:ceylon_milk_tea",
+    "flavor_immersed_daily_potus:cheese_cake_milk_tea",
+    "flavor_immersed_daily_potus:cheese_matcha_latte",
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_blueberry",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_dragon_fruit",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_grape",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_green_grape",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_lychee",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_mango",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_mulberry",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:cheese_pulpy_peach",
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_pineapple",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_pulpy_strawberry",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:cheese_taro_balls_grape",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:cherry_americano",
+    "flavor_immersed_daily_potus:cherry_latte",
+    "flavor_immersed_daily_potus:cherry_smoothie",
+    "flavor_immersed_daily_potus:cherry_sparkling_water",
+    "flavor_immersed_daily_potus:chilled_lemon_water",
+    {
+      "id": "flavor_immersed_daily_potus:chilled_pomelo_water",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:chrysanthemum_tea",
+    "flavor_immersed_daily_potus:citrus_americano",
+    "flavor_immersed_daily_potus:citrus_latte",
+    "flavor_immersed_daily_potus:citrus_smoothie",
+    "flavor_immersed_daily_potus:citrus_sparkling_water",
+    "flavor_immersed_daily_potus:cocoa_frappe",
+    "flavor_immersed_daily_potus:coconut_mango_frappe",
+    "flavor_immersed_daily_potus:coconut_milk_grass_jelly_drink",
+    "flavor_immersed_daily_potus:coconut_milk_taro_balls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:coconut_smoothie",
+    "flavor_immersed_daily_potus:coconut_sparkling_water",
+    "flavor_immersed_daily_potus:coffee_frappe",
+    "flavor_immersed_daily_potus:cookie_green_milk_tea",
+    "flavor_immersed_daily_potus:cookie_milk_tea",
+    "flavor_immersed_daily_potus:cream_latte",
+    "flavor_immersed_daily_potus:creme_brulee_green_milk_tea",
+    "flavor_immersed_daily_potus:creme_brulee_milk_tea",
+    "flavor_immersed_daily_potus:crystal_jelly_whole_milk",
+    "flavor_immersed_daily_potus:cultured_milk_americano",
+    "flavor_immersed_daily_potus:da_hong_pao",
+    "flavor_immersed_daily_potus:da_hong_pao_light_milk_tea",
+    "flavor_immersed_daily_potus:dark_chocolate_americano",
+    "flavor_immersed_daily_potus:dark_chocolate_latte",
+    "flavor_immersed_daily_potus:dekopon_americano",
+    "flavor_immersed_daily_potus:dekopon_latte",
+    "flavor_immersed_daily_potus:dekopon_smoothie",
+    "flavor_immersed_daily_potus:dekopon_sparkling_water",
+    "flavor_immersed_daily_potus:deluxe_grass_jelly_drink",
+    "flavor_immersed_daily_potus:double_coconut",
+    "flavor_immersed_daily_potus:double_peach_frappe",
+    "flavor_immersed_daily_potus:dragon_fruit_americano",
+    "flavor_immersed_daily_potus:dragon_fruit_latte",
+    "flavor_immersed_daily_potus:dragon_fruit_smoothie",
+    "flavor_immersed_daily_potus:dragon_fruit_sparkling_water",
+    "flavor_immersed_daily_potus:durian_americano",
+    "flavor_immersed_daily_potus:durian_latte",
+    "flavor_immersed_daily_potus:durian_smoothie",
+    "flavor_immersed_daily_potus:durian_sparkling_water",
+    "flavor_immersed_daily_potus:fermented_rice_fresh_milk_tea",
+    "flavor_immersed_daily_potus:fermented_rice_mochi_milk_tea",
+    "flavor_immersed_daily_potus:flat_peach_americano",
+    "flavor_immersed_daily_potus:flat_peach_latte",
+    "flavor_immersed_daily_potus:flat_peach_smoothie",
+    "flavor_immersed_daily_potus:flat_peach_sparkling_water",
+    "flavor_immersed_daily_potus:foam_americano",
+    "flavor_immersed_daily_potus:foam_black_tea",
+    "flavor_immersed_daily_potus:foam_black_tea_latte",
+    "flavor_immersed_daily_potus:foam_green_tea",
+    "flavor_immersed_daily_potus:foam_green_tea_latte",
+    "flavor_immersed_daily_potus:four_seasons",
+    "flavor_immersed_daily_potus:four_seasons_light_milk_tea",
+    "flavor_immersed_daily_potus:fresh_coconut_black_sesame",
+    "flavor_immersed_daily_potus:fresh_coconut_cocoa",
+    "flavor_immersed_daily_potus:fresh_coconut_fresh_milk_tea",
+    "flavor_immersed_daily_potus:fresh_coconut_jasmine_milk_tea",
+    "flavor_immersed_daily_potus:fresh_coconut_latte",
+    "flavor_immersed_daily_potus:fresh_coconut_matcha_latte",
+    "flavor_immersed_daily_potus:fresh_coconut_matcha_mochi",
+    "flavor_immersed_daily_potus:fresh_coconut_oolong_milk_tea",
+    "flavor_immersed_daily_potus:fresh_milk_grass_jelly_drink",
+    "flavor_immersed_daily_potus:gardenia_green_tea",
+    "flavor_immersed_daily_potus:gardenia_light_milk_tea",
+    "flavor_immersed_daily_potus:gardenia_oolong",
+    "flavor_immersed_daily_potus:gardenia_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:gardenia_pulpy_peach",
+    "flavor_immersed_daily_potus:gardenia_white_peach_light_milk_tea",
+    "flavor_immersed_daily_potus:grape_americano",
+    "flavor_immersed_daily_potus:grape_crystal_jelly",
+    "flavor_immersed_daily_potus:grape_jasmine_iced_milk",
+    "flavor_immersed_daily_potus:grape_latte",
+    "flavor_immersed_daily_potus:grape_lemon_tea",
+    "flavor_immersed_daily_potus:grape_smoothie",
+    "flavor_immersed_daily_potus:grape_sparkling_water",
+    "flavor_immersed_daily_potus:green_apple_americano",
+    "flavor_immersed_daily_potus:green_apple_latte",
+    "flavor_immersed_daily_potus:green_apple_smoothie",
+    "flavor_immersed_daily_potus:green_apple_sparkling_water",
+    "flavor_immersed_daily_potus:green_grape_americano",
+    "flavor_immersed_daily_potus:green_grape_boba",
+    "flavor_immersed_daily_potus:green_grape_jasmine_green_milk_tea",
+    "flavor_immersed_daily_potus:green_grape_jasmine_milk_tea",
+    "flavor_immersed_daily_potus:green_grape_latte",
+    "flavor_immersed_daily_potus:green_grape_smoothie",
+    "flavor_immersed_daily_potus:green_grape_sparkling_water",
+    "flavor_immersed_daily_potus:green_grape_young_coconut",
+    "flavor_immersed_daily_potus:green_mango_americano",
+    "flavor_immersed_daily_potus:green_mango_latte",
+    "flavor_immersed_daily_potus:green_mango_smoothie",
+    "flavor_immersed_daily_potus:green_mango_sparkling_water",
+    "flavor_immersed_daily_potus:green_plum_americano",
+    "flavor_immersed_daily_potus:green_plum_crystal_jelly",
+    "flavor_immersed_daily_potus:green_plum_latte",
+    "flavor_immersed_daily_potus:green_plum_smoothie",
+    "flavor_immersed_daily_potus:green_plum_sparkling_water",
+    {
+      "id": "flavor_immersed_daily_potus:guava_americano",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:guava_latte",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:guava_smoothie",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:guava_sparkling_water",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:hami_melon_americano",
+    "flavor_immersed_daily_potus:hami_melon_latte",
+    "flavor_immersed_daily_potus:hami_melon_smoothie",
+    "flavor_immersed_daily_potus:hami_melon_sparkling_water",
+    "flavor_immersed_daily_potus:hawthorn_americano",
+    "flavor_immersed_daily_potus:hawthorn_latte",
+    "flavor_immersed_daily_potus:hawthorn_smoothie",
+    "flavor_immersed_daily_potus:hawthorn_sparkling_water",
+    "flavor_immersed_daily_potus:hibiscus_flower_tea",
+    "flavor_immersed_daily_potus:hibiscus_pulpy_strawberry",
+    "flavor_immersed_daily_potus:honey_peach_americano",
+    "flavor_immersed_daily_potus:honey_peach_gum_drink",
+    "flavor_immersed_daily_potus:honey_peach_latte",
+    "flavor_immersed_daily_potus:honey_peach_smoothie",
+    "flavor_immersed_daily_potus:honey_peach_sparkling_water",
+    {
+      "id": "flavor_immersed_daily_potus:honey_pomelo_light_milk_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:honey_pomelo_tea",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:honeysuckle_tea",
+    "flavor_immersed_daily_potus:horn_melon_americano",
+    "flavor_immersed_daily_potus:horn_melon_latte",
+    "flavor_immersed_daily_potus:horn_melon_smoothie",
+    "flavor_immersed_daily_potus:horn_melon_sparkling_water",
+    "flavor_immersed_daily_potus:iced_americano",
+    "flavor_immersed_daily_potus:jasmine_black_tea",
+    "flavor_immersed_daily_potus:jasmine_coconut_light_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_green_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_green_tea",
+    "flavor_immersed_daily_potus:jasmine_latte",
+    "flavor_immersed_daily_potus:jasmine_light_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_pulpy_green_grape",
+    "flavor_immersed_daily_potus:jasmine_pure_tea",
+    "flavor_immersed_daily_potus:jasmine_snow_cap_light_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_young_coconut",
+    "flavor_immersed_daily_potus:jin_xuan_light_milk_tea",
+    "flavor_immersed_daily_potus:jin_xuan_oolong",
+    "flavor_immersed_daily_potus:jujube_americano",
+    "flavor_immersed_daily_potus:jujube_latte",
+    "flavor_immersed_daily_potus:jujube_peach_gum_nectar",
+    "flavor_immersed_daily_potus:jujube_smoothie",
+    "flavor_immersed_daily_potus:jujube_sparkling_water",
+    "flavor_immersed_daily_potus:jujube_walnut_milk_tea",
+    "flavor_immersed_daily_potus:kale_garden_tea",
+    "flavor_immersed_daily_potus:kiwi_americano",
+    "flavor_immersed_daily_potus:kiwi_latte",
+    "flavor_immersed_daily_potus:kiwi_smoothie",
+    "flavor_immersed_daily_potus:kiwi_sparkling_water",
+    "flavor_immersed_daily_potus:lavender_light_milk_tea",
+    "flavor_immersed_daily_potus:lemon_americano",
+    "flavor_immersed_daily_potus:lemon_black_tea_latte",
+    "flavor_immersed_daily_potus:lemon_crystal_jelly",
+    "flavor_immersed_daily_potus:lemon_green_tea",
+    "flavor_immersed_daily_potus:lemon_green_tea_latte",
+    "flavor_immersed_daily_potus:lemon_jasmine_iced_milk",
+    "flavor_immersed_daily_potus:lemon_latte",
+    "flavor_immersed_daily_potus:lemon_smoothie",
+    "flavor_immersed_daily_potus:lemon_sparkling_water",
+    "flavor_immersed_daily_potus:lemon_young_coconut",
+    "flavor_immersed_daily_potus:longjing_green_tea",
+    "flavor_immersed_daily_potus:longjing_light_milk_tea",
+    "flavor_immersed_daily_potus:loquat_americano",
+    "flavor_immersed_daily_potus:loquat_latte",
+    "flavor_immersed_daily_potus:loquat_smoothie",
+    "flavor_immersed_daily_potus:loquat_sparkling_water",
+    "flavor_immersed_daily_potus:lychee_americano",
+    "flavor_immersed_daily_potus:lychee_crystal_jelly",
+    "flavor_immersed_daily_potus:lychee_latte",
+    "flavor_immersed_daily_potus:lychee_smoothie",
+    "flavor_immersed_daily_potus:lychee_sparkling_water",
+    "flavor_immersed_daily_potus:lychee_young_coconut",
+    "flavor_immersed_daily_potus:magnolia_green_tea",
+    "flavor_immersed_daily_potus:magnolia_light_milk_tea",
+    "flavor_immersed_daily_potus:magnolia_oolong",
+    "flavor_immersed_daily_potus:magnolia_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:magnolia_pulpy_grape",
+    "flavor_immersed_daily_potus:mandarin_americano",
+    "flavor_immersed_daily_potus:mandarin_latte",
+    "flavor_immersed_daily_potus:mango_americano",
+    "flavor_immersed_daily_potus:mango_boba",
+    "flavor_immersed_daily_potus:mango_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:mango_coconut_milk_grass_jelly_drink",
+    "flavor_immersed_daily_potus:mango_coconut_yogurt_drink",
+    "flavor_immersed_daily_potus:mango_frappe",
+    "flavor_immersed_daily_potus:mango_latte",
+    {
+      "id": "flavor_immersed_daily_potus:mango_pomelo_sago",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:mango_rich_coconut_milk",
+    "flavor_immersed_daily_potus:mango_smoothie",
+    "flavor_immersed_daily_potus:mango_sparkling_water",
+    "flavor_immersed_daily_potus:mangosteen_americano",
+    "flavor_immersed_daily_potus:mangosteen_latte",
+    "flavor_immersed_daily_potus:mangosteen_smoothie",
+    "flavor_immersed_daily_potus:mangosteen_sparkling_water",
+    "flavor_immersed_daily_potus:matcha_cheese_foam",
+    "flavor_immersed_daily_potus:matcha_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:matcha_frappe",
+    "flavor_immersed_daily_potus:matcha_velvet_latte",
+    "flavor_immersed_daily_potus:melon_americano",
+    "flavor_immersed_daily_potus:melon_latte",
+    "flavor_immersed_daily_potus:melon_smoothie",
+    "flavor_immersed_daily_potus:melon_sparkling_water",
+    "flavor_immersed_daily_potus:mochi_grass_jelly_drink",
+    "flavor_immersed_daily_potus:mulberry_americano",
+    "flavor_immersed_daily_potus:mulberry_latte",
+    "flavor_immersed_daily_potus:mulberry_smoothie",
+    "flavor_immersed_daily_potus:mulberry_sparkling_water",
+    "flavor_immersed_daily_potus:nata_de_coco_grass_jelly_drink",
+    "flavor_immersed_daily_potus:nata_de_coco_sago_nectar",
+    "flavor_immersed_daily_potus:nectarine_americano",
+    "flavor_immersed_daily_potus:nectarine_latte",
+    "flavor_immersed_daily_potus:nectarine_smoothie",
+    "flavor_immersed_daily_potus:nectarine_sparkling_water",
+    "flavor_immersed_daily_potus:oat_latte",
+    "flavor_immersed_daily_potus:orange_c_americano",
+    "flavor_immersed_daily_potus:orange_c_latte",
+    "flavor_immersed_daily_potus:orange_smoothie",
+    "flavor_immersed_daily_potus:orange_sparkling_water",
+    "flavor_immersed_daily_potus:original_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:original_grass_jelly_drink",
+    "flavor_immersed_daily_potus:osmanthus_black_tea",
+    "flavor_immersed_daily_potus:osmanthus_cheese_pulpy_grape",
+    "flavor_immersed_daily_potus:osmanthus_fermented_rice_dumplings",
+    "flavor_immersed_daily_potus:osmanthus_fermented_rice_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_green_tea",
+    "flavor_immersed_daily_potus:osmanthus_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_longjing_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_oolong",
+    "flavor_immersed_daily_potus:osmanthus_peach_gum_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_peach_gum_nectar",
+    "flavor_immersed_daily_potus:osmanthus_pulpy_grape",
+    "flavor_immersed_daily_potus:osmanthus_pulpy_snow_pear",
+    "flavor_immersed_daily_potus:osmanthus_red_bean_fresh_milk",
+    "flavor_immersed_daily_potus:osmanthus_rock_tea_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_smoked_plum_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_sticky_rice_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_young_coconut",
+    "flavor_immersed_daily_potus:papaya_americano",
+    "flavor_immersed_daily_potus:papaya_latte",
+    "flavor_immersed_daily_potus:papaya_smoothie",
+    "flavor_immersed_daily_potus:papaya_sparkling_water",
+    "flavor_immersed_daily_potus:passionfruit_flavored_pineapple_tea",
+    "flavor_immersed_daily_potus:peach_blossom_oolong",
+    "flavor_immersed_daily_potus:peach_blossom_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:peach_blossom_pulpy_yellow_peach",
+    "flavor_immersed_daily_potus:peach_four_seasons",
+    "flavor_immersed_daily_potus:peach_gum_jujube_whole_milk",
+    "flavor_immersed_daily_potus:peach_mango_iced_tea",
+    "flavor_immersed_daily_potus:peach_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:peanut_black_sesame_whole_milk",
+    "flavor_immersed_daily_potus:peanut_fresh_milk_tea",
+    "flavor_immersed_daily_potus:peanut_grass_jelly_drink",
+    "flavor_immersed_daily_potus:peanut_mochi_whole_milk",
+    "flavor_immersed_daily_potus:peanut_taro_balls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:pearls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:pearls_taro_balls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:pineapple_americano",
+    "flavor_immersed_daily_potus:pineapple_latte",
+    "flavor_immersed_daily_potus:pineapple_smoothie",
+    "flavor_immersed_daily_potus:pineapple_sparkling_water",
+    "flavor_immersed_daily_potus:plum_americano",
+    "flavor_immersed_daily_potus:plum_latte",
+    "flavor_immersed_daily_potus:plum_smoothie",
+    "flavor_immersed_daily_potus:plum_sparkling_water",
+    "flavor_immersed_daily_potus:pomegranate_americano",
+    "flavor_immersed_daily_potus:pomegranate_latte",
+    "flavor_immersed_daily_potus:pomegranate_smoothie",
+    "flavor_immersed_daily_potus:pomegranate_sparkling_water",
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_c_americano",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_c_latte",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_jasmine_iced_milk",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_lemon_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_smoothie",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pomelo_sparkling_water",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:pudding_grass_jelly_drink",
+    "flavor_immersed_daily_potus:pudding_pearls_milk_tea",
+    "flavor_immersed_daily_potus:pudding_sago_nectar",
+    "flavor_immersed_daily_potus:pulpy_bayberry",
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_blueberry",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_dragon_fruit",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_grape",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_green_grape",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_guava",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_lychee",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_mango",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_mulberry",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:pulpy_peach",
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_pineapple",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_strawberry",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:pulpy_watermelon",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:purple_rice_fermented_rice_whole_milk",
+    "flavor_immersed_daily_potus:purple_rice_grass_jelly_drink",
+    "flavor_immersed_daily_potus:red_bean_crystal_jelly",
+    "flavor_immersed_daily_potus:red_bean_grass_jelly_drink",
+    "flavor_immersed_daily_potus:red_bean_matcha_fresh_milk",
+    "flavor_immersed_daily_potus:red_bean_milk_tea",
+    "flavor_immersed_daily_potus:red_bean_mochi_milk_tea",
+    "flavor_immersed_daily_potus:red_bean_peanut_grass_jelly_drink",
+    "flavor_immersed_daily_potus:red_bean_pearls_milk_tea",
+    "flavor_immersed_daily_potus:red_bean_rich_coconut_milk",
+    "flavor_immersed_daily_potus:red_bean_sticky_rice_whole_milk",
+    "flavor_immersed_daily_potus:red_bean_taro_balls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:rich_cheese_latte",
+    "flavor_immersed_daily_potus:roasted_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:roasted_rock_tea",
+    "flavor_immersed_daily_potus:roasted_tieguanyin",
+    "flavor_immersed_daily_potus:rock_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:rose_americano",
+    "flavor_immersed_daily_potus:rose_black_tea",
+    "flavor_immersed_daily_potus:rose_cheese_pulpy_lychee",
+    "flavor_immersed_daily_potus:rose_fermented_rice_fresh_milk",
+    "flavor_immersed_daily_potus:rose_latte",
+    "flavor_immersed_daily_potus:rose_light_milk_tea",
+    "flavor_immersed_daily_potus:rose_lychee_light_milk_tea",
+    "flavor_immersed_daily_potus:rose_matcha_latte",
+    "flavor_immersed_daily_potus:rose_pulpy_lychee",
+    "flavor_immersed_daily_potus:sago_nectar",
+    "flavor_immersed_daily_potus:sea_salt_rock_tea_light_milk_tea",
+    "flavor_immersed_daily_potus:signature_grass_jelly_drink",
+    "flavor_immersed_daily_potus:snow_fungus_peach_gum_whole_milk",
+    "flavor_immersed_daily_potus:snow_pear_americano",
+    "flavor_immersed_daily_potus:snow_pear_latte",
+    "flavor_immersed_daily_potus:snow_pear_smoothie",
+    "flavor_immersed_daily_potus:snow_pear_sparkling_water",
+    "flavor_immersed_daily_potus:soy_milk_latte",
+    "flavor_immersed_daily_potus:starfruit_americano",
+    "flavor_immersed_daily_potus:starfruit_latte",
+    "flavor_immersed_daily_potus:starfruit_pineapple_snow_pear_iced_tea",
+    "flavor_immersed_daily_potus:starfruit_pineapple_snow_pear_iced_tea_americano",
+    "flavor_immersed_daily_potus:starfruit_smoothie",
+    "flavor_immersed_daily_potus:starfruit_sparkling_water",
+    "flavor_immersed_daily_potus:strawberry_americano",
+    "flavor_immersed_daily_potus:strawberry_boba",
+    "flavor_immersed_daily_potus:strawberry_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:strawberry_frappe",
+    "flavor_immersed_daily_potus:strawberry_latte",
+    "flavor_immersed_daily_potus:strawberry_smoothie",
+    "flavor_immersed_daily_potus:strawberry_sparkling_water",
+    "flavor_immersed_daily_potus:sweet_berry_americano",
+    "flavor_immersed_daily_potus:sweet_berry_latte",
+    "flavor_immersed_daily_potus:sweet_berry_smoothie",
+    "flavor_immersed_daily_potus:sweet_berry_sparkling_water",
+    "flavor_immersed_daily_potus:tangerine_smoothie",
+    "flavor_immersed_daily_potus:tangerine_sparkling_water",
+    "flavor_immersed_daily_potus:taro_balls_grape_iced_tea",
+    "flavor_immersed_daily_potus:taro_balls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:taro_balls_green_milk_tea",
+    "flavor_immersed_daily_potus:taro_balls_milk_tea",
+    "flavor_immersed_daily_potus:taro_balls_pearls_milk_tea",
+    "flavor_immersed_daily_potus:taro_balls_sago_nectar",
+    "flavor_immersed_daily_potus:taro_paste_grass_jelly_drink",
+    "flavor_immersed_daily_potus:taro_paste_green_milk_tea",
+    "flavor_immersed_daily_potus:taro_paste_milk_tea",
+    "flavor_immersed_daily_potus:taro_paste_mochi_whole_milk",
+    "flavor_immersed_daily_potus:taro_paste_rich_coconut_milk",
+    "flavor_immersed_daily_potus:tieguanyin",
+    "flavor_immersed_daily_potus:tieguanyin_light_milk_tea",
+    "flavor_immersed_daily_potus:vanilla_americano",
+    "flavor_immersed_daily_potus:vanilla_frappe",
+    "flavor_immersed_daily_potus:vanilla_ice_cream_latte",
+    "flavor_immersed_daily_potus:vanilla_latte",
+    "flavor_immersed_daily_potus:vanilla_milk_tea",
+    "flavor_immersed_daily_potus:velvet_latte",
+    "flavor_immersed_daily_potus:watermelon_americano",
+    "flavor_immersed_daily_potus:watermelon_boba",
+    "flavor_immersed_daily_potus:watermelon_latte",
+    "flavor_immersed_daily_potus:watermelon_smoothie",
+    "flavor_immersed_daily_potus:watermelon_sparkling_water",
+    "flavor_immersed_daily_potus:watermelon_young_coconut",
+    "flavor_immersed_daily_potus:white_chocolate_americano",
+    "flavor_immersed_daily_potus:white_chocolate_latte",
+    "flavor_immersed_daily_potus:winter_jujube_americano",
+    "flavor_immersed_daily_potus:winter_jujube_latte",
+    "flavor_immersed_daily_potus:winter_jujube_smoothie",
+    "flavor_immersed_daily_potus:winter_jujube_sparkling_water",
+    "flavor_immersed_daily_potus:yellow_peach_americano",
+    "flavor_immersed_daily_potus:yellow_peach_latte",
+    "flavor_immersed_daily_potus:yellow_peach_smoothie",
+    "flavor_immersed_daily_potus:yellow_peach_sparkling_water",
+    "flavor_immersed_daily_potus:yogurt_purple_rice_nectar",
+    "flavor_immersed_daily_potus:young_coconut_cold_brew_americano",
+    {
+      "id": "flavor_immersed_daily_potus:rose_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:honey_pomelo_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:grass_jelly_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:smoked_plum_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:green_apple_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:red_date_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:bayberry_soda",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:rose_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:honey_pomelo_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:black_sesame_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:grass_jelly_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:smoked_plum_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:green_apple_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:red_date_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:bayberry_milk_drink",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:rose_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:grass_jelly_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:smoked_plum_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:green_apple_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:red_date_fruit_tea",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily_potus:bayberry_fruit_tea",
+      "required": false
+    }
+  ]
+}

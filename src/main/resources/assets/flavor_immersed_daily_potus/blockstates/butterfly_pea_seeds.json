@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_0"
+    },
+    "age=1": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_0"
+    },
+    "age=2": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_1"
+    },
+    "age=3": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_1"
+    },
+    "age=4": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_2"
+    },
+    "age=5": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_2"
+    },
+    "age=6": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_3"
+    },
+    "age=7": {
+      "model": "flavor_immersed_daily_potus:block/butterfly_pea_seeds_3"
+    }
+  }
+}

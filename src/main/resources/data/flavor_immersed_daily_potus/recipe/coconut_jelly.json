@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily:gelatin"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:coconut_jelly",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

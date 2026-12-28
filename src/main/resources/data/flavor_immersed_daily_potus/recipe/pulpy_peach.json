@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:peach_four_seasons"
+    },
+    {
+      "item": "flavor_immersed_daily:honeypeach"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:pulpy_peach",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

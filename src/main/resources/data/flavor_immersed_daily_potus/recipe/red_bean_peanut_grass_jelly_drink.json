@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:red_bean_grass_jelly_drink"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:peanut_bits"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:red_bean_peanut_grass_jelly_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

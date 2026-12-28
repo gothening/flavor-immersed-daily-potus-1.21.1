@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:cafe_americano"
+    },
+    {
+      "item": "flavor_immersed_daily:chocolate"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:dark_chocolate_americano",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

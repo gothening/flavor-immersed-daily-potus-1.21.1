@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:taro_paste"
+    },
+    {
+      "item": "flavor_immersed_daily:tapiocaflour"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:taro_balls",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

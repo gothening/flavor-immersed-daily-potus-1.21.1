@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:espresso"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:hot_fresh_milk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:cafe_au_lait",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "teapot",
+  "cookingTime": 40
+}

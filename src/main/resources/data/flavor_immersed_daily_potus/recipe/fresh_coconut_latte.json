@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:rich_coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:espresso"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:fresh_coconut_latte",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

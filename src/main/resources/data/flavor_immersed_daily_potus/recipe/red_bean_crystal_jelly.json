@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:candied_beans"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:crystal_jelly"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:red_bean_crystal_jelly",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

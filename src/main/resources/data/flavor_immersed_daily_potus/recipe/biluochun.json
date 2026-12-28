@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:biluochun_tea_leaves"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:biluochun",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "teapot",
+  "cookingTime": 40
+}

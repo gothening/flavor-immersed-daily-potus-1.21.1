@@ -1,0 +1,577 @@
+Potus 变更（旧行号 → 新行号，— 为无该行）。fid/ 为工作区共享目录。未移动文件。
+删除 ../fid/120.json 1–1432 → —
+删除 ../fid/121.json 1–5046 → —
+修改 design.md 60 → 60, 266 → 266
+修改 fid-tags.txt — → 74–78, — → 80, — → 83–85, — → 87, — → 89, — → 91, — → 95–98, — → 102–105, — → 383, — → 385, — → 388–392, — → 395–399, — → 401, — → 404–407, — → 409, — → 411, — → 533, — → 535, — → 537–539, — → 541–546, — → 1033–1034, — → 1036, — → 1039, — → 1043–1044, — → 1046, — → 1049, — → 1069, — → 1071–1074, — → 1076, — → 1081, — → 1083–1085, — → 1087, — → 1089, — → 1095–1100, — → 1104, — → 1106–1108, — → 1110, — → 1134–1139, — → 1141–1146
+新增 fid/120.json — → 1–1432
+新增 fid/121.json — → 1–5285
+修改 fid/index.py 3 → 3, — → 34, — → 107, — → 110
+新增 flavors.py — → 1–145
+修改 generate.py 93 → —, — → 492–493
+新增 pixels.ps1 — → 1–40
+修改 potus_preview.html 4–5 → 4–94, 223 → 312, 319 → 408, 599 → —, 622 → 710, 759 → 847–850
+修改 src/main/java/potus/Potus.java 35 → 35–41
+修改 src/main/resources/META-INF/neoforge.mods.toml 39 → 39, 46 → 46
+修改 src/main/resources/assets/flavor_immersed_daily_potus/lang/en_us.json 159 → —, 635 → 634–722
+修改 src/main/resources/assets/flavor_immersed_daily_potus/lang/zh_cn.json 159 → —, 635 → 634–722
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_fruit_tea.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_gummy_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_preserved_fruit.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/bayberry_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_rice.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/black_sesame_yogurt.json — → 1–6
+删除 src/main/resources/assets/flavor_immersed_daily_potus/models/item/chocolate_sauce.json 1–6 → —
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_fruit_tea.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/grass_jelly_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_fruit_tea.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_gummy_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_preserved_fruit.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/green_apple_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_gummy_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_preserved_fruit.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/honey_pomelo_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_fruit_tea.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_gummy_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_preserved_fruit.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_rice.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/red_date_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_fruit_tea.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_gummy_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_rice.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/rose_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_fried_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_fruit_tea.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_gummy_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_hard_candy.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_ice_cream.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_jelly.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_milk_drink.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_popsicle.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_preserved_fruit.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_soda.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_sorbet.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/models/item/smoked_plum_yogurt.json — → 1–6
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_fruit_tea.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_gummy_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_preserved_fruit.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/bayberry_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_rice.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/black_sesame_yogurt.png
+删除 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/chocolate_sauce.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_fruit_tea.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/grass_jelly_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_fruit_tea.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_gummy_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_preserved_fruit.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/green_apple_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_gummy_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_preserved_fruit.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/honey_pomelo_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_fruit_tea.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_gummy_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_preserved_fruit.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_rice.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/red_date_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_fruit_tea.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_gummy_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_rice.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/rose_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_fried_yogurt.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_fruit_tea.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_gummy_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_hard_candy.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_ice_cream.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_jelly.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_milk_drink.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_popsicle.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_preserved_fruit.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_soda.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_sorbet.png
+新增 src/main/resources/assets/flavor_immersed_daily_potus/textures/item/smoked_plum_yogurt.png
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/fruit_tea.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/gummy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/jelly.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/milk_drink.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/preserves.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/bayberry/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/jelly.json — → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/black_sesame/milk_drink.json 1 → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/rice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/black_sesame/yogurt.json — → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/chocolate.json 1 → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/fruit_tea.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/milk_drink.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/grass_jelly/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/fruit_tea.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/gummy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/jelly.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/milk_drink.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/preserves.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/green_apple/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/gummy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/jelly.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/milk_drink.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/preserves.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/honey/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/gummy.json — → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/pomelo/ice_cream.json 1 → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/jelly.json — → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/pomelo/milk_drink.json 1 → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/pomelo/popsicle.json 1 → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/preserves.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/pomelo/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/fruit_tea.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/gummy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/jelly.json — → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/red_date/milk_drink.json 1 → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/preserves.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/rice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/red_date/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/fruit_tea.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/gummy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/jelly.json — → 1
+修改 src/main/resources/data/fid_ingredient/tags/item/rose/milk_drink.json 1 → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/rice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/rose/yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/candy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/fried_yogurt.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/fruit_tea.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/gummy.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/ice_cream.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/jelly.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/milk_drink.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/popsicle.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/preserves.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/shaved_ice.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/soda.json — → 1
+新增 src/main/resources/data/fid_ingredient/tags/item/smoked_plum/yogurt.json — → 1
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_yogurt.json 18 → 18–24
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_fried_yogurt.json — → 1–31
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_fruit_tea.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_gummy_candy.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_hard_candy.json — → 1–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_jelly.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_preserved_fruit.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_soda.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_yogurt.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_fried_yogurt.json — → 1–31
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_hard_candy.json — → 1–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_jelly.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_rice.json — → 1–26
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_yogurt.json — → 1–25
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/carambola_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/carambola_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/carambola_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/carambola_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_blueberry.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_dragon_fruit.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_grape.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_green_grape.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_lychee.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_mango.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_mulberry.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_pineapple.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_strawberry.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_taro_balls_grape.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/chilled_pomelo_water.json 21 → 21–27
+删除 src/main/resources/data/flavor_immersed_daily_potus/recipe/chocolate_sauce.json 1–17 → —
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/dragonfruit_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/dragonfruit_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/dragonfruit_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/dragonfruit_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_yogurt.json 18 → 18–24
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_fruit_tea.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_soda.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/grass_jelly_yogurt.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_fried_yogurt.json — → 1–31
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_fruit_tea.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_gummy_candy.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_hard_candy.json — → 1–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_jelly.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_preserved_fruit.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_soda.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_yogurt.json — → 1–25
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greengrape_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greengrape_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greengrape_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greengrape_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greenplum_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greenplum_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greenplum_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/greenplum_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_americano.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_latte.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_smoothie.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_sparkling_water.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hamimelon_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hamimelon_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hamimelon_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hamimelon_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_yogurt.json 18 → 18–24
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_fried_yogurt.json — → 1–35
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_gummy_candy.json — → 1–24
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_hard_candy.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_ice_cream.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_jelly.json — → 1–33
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_light_milk_tea.json 18 → 18–24
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_milk_drink.json — → 1–32
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_popsicle.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_preserved_fruit.json — → 1–30
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_sauce.json 16 → 16–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_soda.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_sorbet.json — → 1–32
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_tea.json 15 → 15–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_yogurt.json — → 1–29
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honeypeach_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honeypeach_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honeypeach_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/honeypeach_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwifruit_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwifruit_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwifruit_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwifruit_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_pomelo_sago.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mochacafe.json 7 → 7
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pawpaw_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pawpaw_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pawpaw_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pawpaw_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pear_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pear_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pear_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pear_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_c_americano.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_c_latte.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_flavored_syrup.json 16 → 16–22
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_jasmine_iced_milk.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_lemon_tea.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_smoothie.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_sparkling_water.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_blueberry.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_dragon_fruit.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_grape.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_green_grape.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_guava.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_lychee.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_mango.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_mulberry.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_pineapple.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_strawberry.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_watermelon.json 15 → 15–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_fried_yogurt.json — → 1–31
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_fruit_tea.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_gummy_candy.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_hard_candy.json — → 1–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_jelly.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_preserved_fruit.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_rice.json — → 1–26
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_soda.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/red_date_yogurt.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_fried_yogurt.json — → 1–31
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_fruit_tea.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_gummy_candy.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_hard_candy.json — → 1–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_jelly.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_rice.json — → 1–26
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_soda.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_yogurt.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_fried_yogurt.json — → 1–31
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_fruit_tea.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_gummy_candy.json — → 1–20
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_hard_candy.json — → 1–21
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_ice_cream.json — → 1–22
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_jelly.json — → 1–29
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_milk_drink.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_popsicle.json — → 1–19
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_preserved_fruit.json — → 1–26
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_soda.json — → 1–25
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_sorbet.json — → 1–28
+新增 src/main/resources/data/flavor_immersed_daily_potus/recipe/smoked_plum_yogurt.json — → 1–25
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetberry_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetberry_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetberry_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetberry_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetmelon_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetmelon_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetmelon_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetmelon_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/winterjujube_fruit_tea.json 15 → 15–21
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/winterjujube_milk_drink.json 21 → 21–27
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/winterjujube_soda.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/recipe/winterjujube_yogurt.json 18 → 18–24
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drink_syrups.json 10 → 10–13
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks.json 9–43 → 9–148, 100–106 → 205–232, 108–110 → 234–245, 116 → 251–254, 211–214 → 349–364, 230–231 → 380–387, 298 → 454–457, 380–385 → 539–562, 390–397 → 567–598, 399–401 → 600–611, 492 → 702–786
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/americano.json 25 → 25–28, 47 → 50–53
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/coconut.json 3 → 3–6
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/fruit_tea.json 9–43 → 9–148, 100–106 → 205–232, 108–110 → 234–245, 116 → 251–254, 211–214 → 349–364, 230–231 → 380–387, 298 → 454–457, 380–385 → 539–562, 390–397 → 567–598, 399–401 → 600–611
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/latte.json 33 → 33–36, 59 → 62–65
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/light_milk_tea.json 12 → 12–15
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/smoothie.json 21 → 21–24, 41 → 44–47
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/sparkling_water.json 21 → 21–24, 41 → 44–47
+修改 src/main/resources/data/flavor_immersed_daily_potus/tags/item/fruit_pulp.json 44–45 → 44–51
+修改 src/main/resources/potus.tsv 125 → 125, 130 → —, 161 → 160, 353–360 → 352–359, 428 → 427, 434 → 433, 454 → 453, 460 → 459, 463–464 → 462–463, 509 → 508, 532–535 → 531–534, 537 → 536, 539–545 → 538–544, 547–551 → 546–550, 602–604 → 601–603, — → 605–692
+新增 releases/ 和 build/libs/ 下的 [烟火南山：细乳戏分茶]flavor_immersed_daily_potus_20261228_v5.jar（筛选前历史包）
+新增 releases/ 和 build/libs/ 下的 [烟火南山：细乳戏分茶]flavor_immersed_daily_potus_20261228_v6.jar（正式包）
+更新 Potus-source.zip
+新增 build/pre-flavors.zip、build/index-before.py 及 build/flavors.json（构建缓存）
+新增 flavor-changes.txt 1–577

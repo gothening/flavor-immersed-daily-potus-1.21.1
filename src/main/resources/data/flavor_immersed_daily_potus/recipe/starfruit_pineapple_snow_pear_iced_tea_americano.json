@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:starfruit_pineapple_snow_pear_iced_tea"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:espresso"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:starfruit_pineapple_snow_pear_iced_tea_americano",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

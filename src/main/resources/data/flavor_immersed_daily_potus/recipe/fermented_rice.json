@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:cookedglutinousrice"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:fermented_rice",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "jar",
+  "cookingTime": 160
+}

@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:drygreentea"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:magnolia_flower"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:magnolia_green_tea_leaves",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "jar",
+  "cookingTime": 160
+}

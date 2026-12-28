@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/crop",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "crop": "flavor_immersed_daily_potus:block/grass_jelly_seeds_0"
+  }
+}

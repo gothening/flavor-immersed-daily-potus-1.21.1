@@ -1,0 +1,509 @@
+Potus 1.1.0 文件变更，行号从 1 开始。旧 → 新，— 表示对应侧没有内容。无源文件移动或删除。
+build.gradle  修改7 → 7，新增— → 42–47
+generate.py  新增— → 183–233，修改203 → 254–255，新增— → 340–361，修改297 → 371–375，修改302 → 380，新增— → 389，修改314 → 393–394，修改322 → 402，修改343 → 423–432，修改348 → 437，修改354 → 443–446，修改375 → 467，修改377 → 469
+potus_preview.html  修改5 → 5–6，修改33–222 → 34–223，修改224–237 → 225–238，修改239–294 → 240–295，修改298–455 → 299–495，修改533–534 → 573–574，修改536–538 → 576–578，修改540–541 → 580–581，修改546 → 586，修改558 → 598
+src/main/java/potus/Maker.java  新增— → 1–153
+src/main/java/potus/MakerJei.java  新增— → 1–51
+src/main/java/potus/MakerMenu.java  新增— → 1–34
+src/main/java/potus/MakerScreen.java  新增— → 1–28
+src/main/java/potus/Mix.java  新增— → 1–59
+src/main/java/potus/Potus.java  新增— → 46
+src/main/resources/assets/flavor_immersed_daily_potus/blockstates/beverage_maker.json  新增— → 1–20
+src/main/resources/assets/flavor_immersed_daily_potus/lang/en_us.json  修改630 → 630–635
+src/main/resources/assets/flavor_immersed_daily_potus/lang/zh_cn.json  修改630 → 630–635
+src/main/resources/assets/flavor_immersed_daily_potus/models/block/beverage_maker.json  新增— → 1–350
+src/main/resources/assets/flavor_immersed_daily_potus/models/item/beverage_maker.json  新增— → 1–3
+src/main/resources/assets/flavor_immersed_daily_potus/models/item/osmanthus_pulpy_grape.json  新增— → 1–6
+src/main/resources/assets/flavor_immersed_daily_potus/models/item/pulpy_blueberry.json  新增— → 1–6
+src/main/resources/assets/flavor_immersed_daily_potus/models/item/pulpy_dragon_fruit.json  新增— → 1–6
+src/main/resources/assets/flavor_immersed_daily_potus/models/item/pulpy_pineapple.json  新增— → 1–6
+src/main/resources/assets/flavor_immersed_daily_potus/textures/block/beverage_maker.png  新增 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/block/casing.png  新增 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/gui/beverage_maker.png  新增 PNG (176, 166)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/banana_cocoa_yogurt_drink.png  替换 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/cultured_milk.png  替换 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/mango_coconut_yogurt_drink.png  替换 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/osmanthus_pulpy_grape.png  新增 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/pulpy_blueberry.png  新增 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/pulpy_dragon_fruit.png  新增 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/pulpy_pineapple.png  新增 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/white_chocolate.png  替换 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/white_chocolate_americano.png  替换 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/white_chocolate_latte.png  替换 PNG (16, 16)
+src/main/resources/assets/flavor_immersed_daily_potus/textures/item/yogurt_purple_rice_nectar.png  替换 PNG (16, 16)
+src/main/resources/data/flavor_immersed_daily_potus/loot_table/blocks/beverage_maker.json  新增— → 1–19
+src/main/resources/data/flavor_immersed_daily_potus/recipe/all_coconut_supreme.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_cinnamon_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_jasmine_iced_milk.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apple_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/apricot_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/assam_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_cocoa_yogurt_drink.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/banana_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/bayberry_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/beverage_maker.json  新增— → 1–24
+src/main/resources/data/flavor_immersed_daily_potus/recipe/biluochun_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_fresh_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_paste_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/black_sesame_walnut_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/black_tea_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/black_tea_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blood_orange_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blood_orange_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blood_orange_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blood_orange_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/blueberry_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/brown_sugar_mochi_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/brown_sugar_pearls_cocoa_drink.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/brown_sugar_pearls_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/butter_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/butter_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/butterfly_pea_pulpy_lemon.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/camellia_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/carambola_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/caramel_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/caramel_macchiato.json  修改4–10 → 4，修改20–21 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/ceylon_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/ceylon_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_cake_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_foam.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_matcha_latte.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_blueberry.json  修改4–10 → 4，修改20–21 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_dragon_fruit.json  修改4–10 → 4，修改20–21 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_grape.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_green_grape.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_lychee.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_mango.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_mulberry.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_peach.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_pineapple.json  修改4–10 → 4，修改20–21 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_pulpy_strawberry.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cheese_taro_balls_grape.json  修改4–7 → 4，修改20–21 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cherry_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/chilled_lemon_water.json  修改4 → 4，修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/chilled_pomelo_water.json  修改4 → 4，修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/citrus_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/citrus_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/citrus_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/citrus_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cocoa_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_mango_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_milk_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_milk_taro_balls_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coconut_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/coffee_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cold_brew.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cookie_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cookie_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cream_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/creme_brulee_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/creme_brulee_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/crystal_jelly_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/cultured_milk_americano.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/da_hong_pao_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dark_chocolate_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dark_chocolate_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dekopon_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dekopon_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dekopon_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dekopon_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/deluxe_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/double_coconut.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/double_peach_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dragon_fruit_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dragon_fruit_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dragon_fruit_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dragon_fruit_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/dragonfruit_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/durian_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fermented_rice_fresh_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fermented_rice_mochi_milk_tea.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/flat_peach_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/flat_peach_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/flat_peach_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/flat_peach_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/foam.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/foam_americano.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/foam_black_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/foam_black_tea_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/foam_green_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/foam_green_tea_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/four_seasons_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_black_sesame.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_cocoa.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_fresh_milk_tea.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_jasmine_milk_tea.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_matcha_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_matcha_mochi.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_coconut_oolong_milk_tea.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/fresh_milk_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/gardenia_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/gardenia_oolong_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/gardenia_pulpy_peach.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/gardenia_white_peach_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_crystal_jelly.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_jasmine_iced_milk.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_lemon_tea.json  修改7 → 7，修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/grape_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_apple_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_boba.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_jasmine_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_jasmine_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_grape_young_coconut.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_mango_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_mango_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_mango_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_mango_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_plum_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_plum_crystal_jelly.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_plum_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_plum_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_plum_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/green_tea_lattes.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/greengrape_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/greenplum_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/guava_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hami_melon_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hami_melon_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hami_melon_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hami_melon_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hamimelon_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hawthorn_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/hibiscus_pulpy_strawberry.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_peach_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_peach_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_peach_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_peach_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honey_pomelo_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/honeypeach_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/horn_melon_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/horn_melon_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/horn_melon_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/horn_melon_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/iced_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_coconut_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_pulpy_green_grape.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_pure_tea.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_snow_cap_light_milk_tea.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jasmine_young_coconut.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jin_xuan_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jujube_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jujube_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jujube_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jujube_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/jujube_walnut_milk_tea.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/kale_garden_tea.json  修改7 → 7，修改10 → 10，修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwi_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwi_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwi_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwi_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/kiwifruit_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lavender_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_black_tea_latte.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_crystal_jelly.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_green_tea.json  修改4 → 4，修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_green_tea_latte.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_jasmine_iced_milk.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemon_young_coconut.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lemonredtea.json  修改4 → 4，修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/light_milk.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/longjing_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/loquat_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_crystal_jelly.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/lychee_young_coconut.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/magnolia_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/magnolia_oolong_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/magnolia_pulpy_grape.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mandarin_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mandarin_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_boba.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_coconut_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_coconut_milk_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_coconut_yogurt_drink.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_pomelo_sago.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_rich_coconut_milk.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mango_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mangosteen_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/matcha_cheese_foam.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/matcha_coconut_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/matcha_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/matcha_velvet_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/melon_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/melon_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/melon_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/melon_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/milk_froth.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mochacafe.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mochi_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/mulberry_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nata_de_coco_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nata_de_coco_sago_nectar.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/nectarine_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/oat_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_c_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_c_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/orange_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/original_coconut_jelly_drink.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/original_grass_jelly_drink.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_cheese_pulpy_grape.json  修改4–10 → 4，修改20–21 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_fermented_rice_dumplings.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_fermented_rice_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_longjing_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_peach_gum_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_pulpy_grape.json  新增— → 1–22
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_pulpy_snow_pear.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_red_bean_fresh_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_rock_tea_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_smoked_plum_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_sticky_rice_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/osmanthus_young_coconut.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/papaya_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/papaya_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/papaya_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/papaya_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/passionfruit_flavored_pineapple_tea.json  修改4 → 4，修改7 → 7，修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pawpaw_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peach_blossom_oolong_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peach_blossom_pulpy_yellow_peach.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peach_four_seasons.json  修改4 → 4，修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peach_gum_jujube_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peach_mango_iced_tea.json  修改4 → 4，修改7 → 7，修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peach_oolong_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peanut_black_sesame_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peanut_fresh_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peanut_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peanut_mochi_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/peanut_taro_balls_grass_jelly_drink.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pear_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pearls_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pearls_taro_balls_grass_jelly_drink.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pineapple_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/plum_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomegranate_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_c_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_c_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_jasmine_iced_milk.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_lemon_tea.json  修改4 → 4，修改7 → 7，修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pomelo_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pudding_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pudding_pearls_milk_tea.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pudding_sago_nectar.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_bayberry.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_blueberry.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_dragon_fruit.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_grape.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_green_grape.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_guava.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_lychee.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_mango.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_mulberry.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_peach.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_pineapple.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_strawberry.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/pulpy_watermelon.json  修改4 → 4，删除8–10 → —，修改17–18 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/purple_rice_fermented_rice_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/purple_rice_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_crystal_jelly.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_matcha_fresh_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_mochi_milk_tea.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_peanut_grass_jelly_drink.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_pearls_milk_tea.json  修改4–10 → 4，修改20–21 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_rich_coconut_milk.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_sticky_rice_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/red_bean_taro_balls_grass_jelly_drink.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rich_cheese_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/roasted_oolong_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rock_oolong_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_cheese_pulpy_lychee.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_fermented_rice_fresh_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_lychee_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_matcha_latte.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/rose_pulpy_lychee.json  新增— → 3–5，修改17–18 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sago_nectar.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sea_salt_foam.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sea_salt_rock_tea_light_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/signature_grass_jelly_drink.json  修改23–25 → 23–24
+src/main/resources/data/flavor_immersed_daily_potus/recipe/snow_fungus_peach_gum_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/snow_pear_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/snow_pear_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/snow_pear_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/snow_pear_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/soy_milk_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/starfruit_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/starfruit_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/starfruit_pineapple_snow_pear_iced_tea.json  修改4 → 4，修改7 → 7，修改10 → 10，修改23–25 → 23–24
+src/main/resources/data/flavor_immersed_daily_potus/recipe/starfruit_pineapple_snow_pear_iced_tea_americano.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/starfruit_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/starfruit_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_boba.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_coconut_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/strawberry_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sweet_berry_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sweet_berry_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sweet_berry_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sweet_berry_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetberry_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/sweetmelon_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/tangerine_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_balls_grape_iced_tea.json  修改20–21 → 20
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_balls_grass_jelly_drink.json  修改23–25 → 23–24
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_balls_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_balls_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_balls_pearls_milk_tea.json  修改4–10 → 4，修改20–21 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_balls_sago_nectar.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_paste_grass_jelly_drink.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_paste_green_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_paste_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_paste_mochi_whole_milk.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/taro_paste_rich_coconut_milk.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/tieguanyin_light_milk_tea.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/vanilla_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/vanilla_frappe.json  修改20–21 → 20–21
+src/main/resources/data/flavor_immersed_daily_potus/recipe/vanilla_ice_cream_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/vanilla_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/vanilla_milk_tea.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/velvet_latte.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/velvet_milk.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_boba.json  修改17–18 → 17
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/watermelon_young_coconut.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/white_chocolate_americano.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/white_chocolate_latte.json  修改4–7 → 4，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/winter_jujube_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/winter_jujube_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/winter_jujube_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/winter_jujube_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/winterjujube_fruit_tea.json  新增— → 1–16
+src/main/resources/data/flavor_immersed_daily_potus/recipe/yellow_peach_americano.json  修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/yellow_peach_latte.json  修改4 → 4，修改7–10 → 7，修改17–18 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/yellow_peach_smoothie.json  修改17–18 → 17–18
+src/main/resources/data/flavor_immersed_daily_potus/recipe/yellow_peach_sparkling_water.json  修改14–15 → 14–15
+src/main/resources/data/flavor_immersed_daily_potus/recipe/yogurt_purple_rice_nectar.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/recipe/young_coconut_cold_brew_americano.json  修改14–15 → 14
+src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/coconut.json  新增— → 3
+src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks/fruit_tea.json  新增— → 3–87，新增— → 89–99，新增— → 110–180，新增— → 182–223，新增— → 225–243，新增— → 245–287，新增— → 289–332，新增— → 334–342，新增— → 344–355，新增— → 357–388，新增— → 390–391，新增— → 399，新增— → 402–420，修改32 → 422–492
+src/main/resources/data/flavor_immersed_daily_potus/tags/item/drinks.json  新增— → 9–43，新增— → 342，新增— → 390–391，新增— → 399
+src/main/resources/data/minecraft/tags/block/mineable/pickaxe.json  新增— → 1–5
+src/main/resources/potus.tsv  新增— → 602–605
+build\libs\flavor_immersed_daily_potus-1.21.1-1.1.0.jar 新增编译包
+Potus-source.zip 更新源码压缩包
+build/before-mixer.zip 新增旧资源备份（仅本地）
+build/potus.cp 新增第 1 行，编译路径
+changes-1.1.0.txt 新增第 1–509 行

@@ -1,0 +1,42 @@
+{
+  "values": [
+    {
+      "id": "flavor_immersed_daily_fruit:coconut_fruit_tea",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:all_coconut_supreme",
+    "flavor_immersed_daily_potus:coconut_mango_frappe",
+    "flavor_immersed_daily_potus:coconut_milk_grass_jelly_drink",
+    "flavor_immersed_daily_potus:coconut_milk_taro_balls_grass_jelly_drink",
+    "flavor_immersed_daily_potus:coconut_smoothie",
+    "flavor_immersed_daily_potus:coconut_sparkling_water",
+    "flavor_immersed_daily_potus:double_coconut",
+    "flavor_immersed_daily_potus:fresh_coconut_black_sesame",
+    "flavor_immersed_daily_potus:fresh_coconut_cocoa",
+    "flavor_immersed_daily_potus:fresh_coconut_fresh_milk_tea",
+    "flavor_immersed_daily_potus:fresh_coconut_jasmine_milk_tea",
+    "flavor_immersed_daily_potus:fresh_coconut_latte",
+    "flavor_immersed_daily_potus:fresh_coconut_matcha_latte",
+    "flavor_immersed_daily_potus:fresh_coconut_matcha_mochi",
+    "flavor_immersed_daily_potus:fresh_coconut_oolong_milk_tea",
+    "flavor_immersed_daily_potus:green_grape_young_coconut",
+    "flavor_immersed_daily_potus:jasmine_coconut_light_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_young_coconut",
+    "flavor_immersed_daily_potus:lemon_young_coconut",
+    "flavor_immersed_daily_potus:lychee_young_coconut",
+    "flavor_immersed_daily_potus:mango_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:mango_coconut_milk_grass_jelly_drink",
+    "flavor_immersed_daily_potus:mango_coconut_yogurt_drink",
+    "flavor_immersed_daily_potus:mango_rich_coconut_milk",
+    "flavor_immersed_daily_potus:matcha_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:nata_de_coco_grass_jelly_drink",
+    "flavor_immersed_daily_potus:nata_de_coco_sago_nectar",
+    "flavor_immersed_daily_potus:original_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:osmanthus_young_coconut",
+    "flavor_immersed_daily_potus:red_bean_rich_coconut_milk",
+    "flavor_immersed_daily_potus:strawberry_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:taro_paste_rich_coconut_milk",
+    "flavor_immersed_daily_potus:watermelon_young_coconut",
+    "flavor_immersed_daily_potus:young_coconut_cold_brew_americano"
+  ]
+}

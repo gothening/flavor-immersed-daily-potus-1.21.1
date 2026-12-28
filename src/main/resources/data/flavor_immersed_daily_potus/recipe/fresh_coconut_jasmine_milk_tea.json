@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:rich_coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:jasmine_green_tea"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:fresh_coconut_jasmine_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:grass_jelly_jelly"
+    },
+    {
+      "item": "flavor_immersed_daily:whitesugarsyrup"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:original_grass_jelly_drink",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

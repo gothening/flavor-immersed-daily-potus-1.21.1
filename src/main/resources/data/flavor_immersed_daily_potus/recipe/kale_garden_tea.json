@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:kale"
+    },
+    {
+      "item": "flavor_immersed_daily:applejuice"
+    },
+    {
+      "item": "flavor_immersed_daily:lemonjuice"
+    },
+    {
+      "item": "flavor_immersed_daily:greentea"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:kale_garden_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,20 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:gultinousricepowder"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:mochi",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

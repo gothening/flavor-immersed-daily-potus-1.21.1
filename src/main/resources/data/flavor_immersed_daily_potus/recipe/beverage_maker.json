@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "GTG",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "T": {
+      "item": "fidworkblock:teapot"
+    }
+  },
+  "result": {
+    "id": "flavor_immersed_daily_potus:beverage_maker",
+    "count": 1
+  }
+}

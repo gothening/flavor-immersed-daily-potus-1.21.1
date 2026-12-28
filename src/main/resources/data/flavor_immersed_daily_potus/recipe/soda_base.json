@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:nahco_3"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:soda_base",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pressurecooker",
+  "cookingTime": 160
+}

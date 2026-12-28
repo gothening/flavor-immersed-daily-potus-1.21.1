@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:sweetpotato"
+    },
+    {
+      "item": "flavor_immersed_daily:tapiocaflour"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:sweet_potato_balls",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "cookingTime": 160
+}

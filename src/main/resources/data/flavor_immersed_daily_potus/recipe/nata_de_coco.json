@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:coconutjuice"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:nata_de_coco",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "jar",
+  "cookingTime": 160
+}

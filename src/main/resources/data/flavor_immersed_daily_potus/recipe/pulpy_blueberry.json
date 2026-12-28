@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_fruit:blueberry_fruit_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:blueberry"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:pulpy_blueberry",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_fruit"
+    }
+  ]
+}

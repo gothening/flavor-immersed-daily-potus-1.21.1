@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:honeypeachjuive"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:gardenia_green_tea"
+    },
+    {
+      "item": "flavor_immersed_daily:honeypeach"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:gardenia_flower"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:gardenia_pulpy_peach",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:pink_petals"
+    },
+    {
+      "item": "flavor_immersed_daily:oat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:lavender_seeds",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

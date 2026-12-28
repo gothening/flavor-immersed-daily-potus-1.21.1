@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dryredtea"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:edible_rose"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rose_black_tea_leaves",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "jar",
+  "cookingTime": 160
+}

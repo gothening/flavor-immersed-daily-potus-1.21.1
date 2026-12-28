@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:red_tea_seed"
+    },
+    {
+      "item": "flavor_immersed_daily:redtealeaves"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:assam_tea_seedling",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

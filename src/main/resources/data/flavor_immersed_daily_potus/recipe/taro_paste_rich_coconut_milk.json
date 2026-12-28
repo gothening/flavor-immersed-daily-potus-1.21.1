@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:rich_coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:taro_paste"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:taro_paste_rich_coconut_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:lifepeach"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:flat_peach_jam",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "squeezingmachine",
+  "cookingTime": 160
+}

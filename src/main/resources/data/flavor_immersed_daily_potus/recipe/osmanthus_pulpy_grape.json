@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:grapejuice"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:osmanthus_oolong"
+    },
+    {
+      "item": "flavor_immersed_daily:grape"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:osmanthus"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:osmanthus_pulpy_grape",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

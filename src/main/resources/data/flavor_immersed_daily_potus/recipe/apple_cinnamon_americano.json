@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:apple_americano"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:cinnamon_syrup"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:apple_cinnamon_americano",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

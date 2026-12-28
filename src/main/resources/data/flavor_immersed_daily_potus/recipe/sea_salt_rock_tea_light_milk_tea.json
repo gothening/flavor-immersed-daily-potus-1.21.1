@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:roasted_rock_tea"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:sea_salt_foam"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:light_milk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:sea_salt_rock_tea_light_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

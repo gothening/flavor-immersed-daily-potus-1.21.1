@@ -1,0 +1,28 @@
+{
+  "type": "flavor_immersed_daily:egg_breaking",
+  "shaped": false,
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:sorbet"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:green_apple_jam"
+    },
+    {
+      "item": "flavor_immersed_daily:greenapple"
+    }
+  ],
+  "results": [
+    {
+      "id": "flavor_immersed_daily_potus:green_apple_sorbet",
+      "count": 1
+    }
+  ],
+  "cookingTime": 60,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_fruit"
+    }
+  ]
+}

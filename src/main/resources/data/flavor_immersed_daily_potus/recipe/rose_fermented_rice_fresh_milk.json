@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:rose_sauce"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:fermented_rice"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:rose_fermented_rice_fresh_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

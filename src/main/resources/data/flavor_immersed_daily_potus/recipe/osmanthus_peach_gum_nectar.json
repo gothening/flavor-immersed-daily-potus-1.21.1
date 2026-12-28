@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:osmanthus"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:peach_gum"
+    },
+    {
+      "item": "flavor_immersed_daily:whitesugarsyrup"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:osmanthus_peach_gum_nectar",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "teapot",
+  "cookingTime": 40
+}

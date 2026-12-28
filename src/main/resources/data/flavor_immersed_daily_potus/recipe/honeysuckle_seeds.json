@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:pink_petals"
+    },
+    {
+      "item": "flavor_immersed_daily:redtealeaves"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:honeysuckle_seeds",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc"
+}

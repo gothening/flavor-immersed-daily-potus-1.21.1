@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:strawberryjam"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily:sorbet"
+    },
+    {
+      "item": "flavor_immersed_daily:cream"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:strawberry_frappe",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

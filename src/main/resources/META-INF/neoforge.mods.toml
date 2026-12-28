@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "flavor_immersed_daily_potus"
+version = "${version}"
+displayName = "烟火南山：细乳戏分茶"
+description = "Flavor Immersed Daily: Potus"
+
+[[dependencies.flavor_immersed_daily_potus]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+side = "BOTH"
+
+[[dependencies.flavor_immersed_daily_potus]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.219,21.2)"
+side = "BOTH"
+
+[[dependencies.flavor_immersed_daily_potus]]
+modId = "flavor_immersed_daily"
+type = "required"
+versionRange = "[1.21.1-neoforge-2026.11.26,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.flavor_immersed_daily_potus]]
+modId = "fidworkblock"
+type = "required"
+versionRange = "[1.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.flavor_immersed_daily_potus]]
+modId = "flavor_immersed_daily_argo"
+type = "optional"
+versionRange = "[1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.flavor_immersed_daily_potus]]
+modId = "flavor_immersed_daily_fruit"
+type = "optional"
+versionRange = "[1,)"
+ordering = "AFTER"
+side = "BOTH"

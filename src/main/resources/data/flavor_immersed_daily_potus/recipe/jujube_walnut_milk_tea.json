@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:redtea"
+    },
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily:reddate"
+    },
+    {
+      "item": "flavor_immersed_daily:walnut"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:jujube_walnut_milk_tea",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

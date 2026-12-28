@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:milkbottle"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:peanut_bits"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:mochi"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:peanut_mochi_whole_milk",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

@@ -1,0 +1,37 @@
+{
+  "values": [
+    "flavor_immersed_daily_potus:assam_light_milk_tea",
+    "flavor_immersed_daily_potus:biluochun_light_milk_tea",
+    "flavor_immersed_daily_potus:camellia_light_milk_tea",
+    "flavor_immersed_daily_potus:ceylon_light_milk_tea",
+    "flavor_immersed_daily_potus:da_hong_pao_light_milk_tea",
+    "flavor_immersed_daily_potus:four_seasons_light_milk_tea",
+    "flavor_immersed_daily_potus:gardenia_light_milk_tea",
+    "flavor_immersed_daily_potus:gardenia_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:gardenia_white_peach_light_milk_tea",
+    {
+      "id": "flavor_immersed_daily_potus:honey_pomelo_light_milk_tea",
+      "required": false
+    },
+    "flavor_immersed_daily_potus:jasmine_coconut_light_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_light_milk_tea",
+    "flavor_immersed_daily_potus:jasmine_snow_cap_light_milk_tea",
+    "flavor_immersed_daily_potus:jin_xuan_light_milk_tea",
+    "flavor_immersed_daily_potus:lavender_light_milk_tea",
+    "flavor_immersed_daily_potus:longjing_light_milk_tea",
+    "flavor_immersed_daily_potus:magnolia_light_milk_tea",
+    "flavor_immersed_daily_potus:magnolia_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_longjing_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_rock_tea_light_milk_tea",
+    "flavor_immersed_daily_potus:osmanthus_smoked_plum_light_milk_tea",
+    "flavor_immersed_daily_potus:peach_blossom_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:peach_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:roasted_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:rock_oolong_light_milk_tea",
+    "flavor_immersed_daily_potus:rose_light_milk_tea",
+    "flavor_immersed_daily_potus:rose_lychee_light_milk_tea",
+    "flavor_immersed_daily_potus:sea_salt_rock_tea_light_milk_tea",
+    "flavor_immersed_daily_potus:tieguanyin_light_milk_tea"
+  ]
+}

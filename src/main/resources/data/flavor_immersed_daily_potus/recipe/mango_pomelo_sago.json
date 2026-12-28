@@ -1,0 +1,28 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:mango"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:pomelo"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:coconut_milk"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:sago"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:mango_pomelo_sago",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ]
+}

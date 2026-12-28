@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:coconutjuice"
+    },
+    {
+      "item": "flavor_immersed_daily:lychee"
+    },
+    {
+      "item": "flavor_immersed_daily:lycheejuice"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:lychee_young_coconut",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}

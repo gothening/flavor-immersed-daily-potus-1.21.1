@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_potus:ceylon_fresh_leaves"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:ceylon_black_tea_leaves",
+    "count": 1
+  },
+  "type": "fidworkblock:cooking",
+  "appliance": "dryer",
+  "cookingTime": 160
+}

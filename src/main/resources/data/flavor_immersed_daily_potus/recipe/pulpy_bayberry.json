@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:greentea"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:bayberry"
+    },
+    {
+      "item": "flavor_immersed_daily_potus:bayberry_juice"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_potus:pulpy_bayberry",
+    "count": 1
+  },
+  "type": "flavor_immersed_daily_potus:beverage_maker",
+  "cookingTime": 40
+}
